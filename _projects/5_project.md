@@ -1,11 +1,15 @@
 ---
-layout: page
+layout: research
 title: NER Models Evaluation
 description: Russian Cultural Texts Analysis with Traditional and LLM-based Approaches
 img: assets/img/ner_performance_heatmap.png
 importance: 5
 category: work
 github: https://github.com/mary-lev/NER
+slug: ner
+area: ai
+question: How reliably do models identify people, venues and organizations in Russian cultural news?
+status: Public software
 ---
 
 **NER Models Evaluation** provides comprehensive evaluation and modular implementation of Named Entity Recognition (NER) models for Russian cultural texts, comparing traditional NER approaches with modern LLM-based methods on a substantial cultural dataset spanning two decades.

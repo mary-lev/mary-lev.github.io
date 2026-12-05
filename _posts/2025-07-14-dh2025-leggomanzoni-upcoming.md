@@ -2,18 +2,18 @@
 layout: post
 title: "LeggoManzoni: A Multilingual Digital Edition for Translation Studies"
 date: 2025-07-14 09:00:00 +0000
-categories: conferences digital-humanities upcoming
-description: ADHO Digital Humanities Conference 2025, Lisbon, Portugal (Upcoming)
-tags: digital-editions translation-studies multilingual-texts comparative-literature upcoming-talk
+categories: conferences digital-humanities
+description: ADHO Digital Humanities Conference 2025, Lisbon, Portugal
+tags: digital-editions translation-studies multilingual-texts comparative-literature
 ---
 
-## Upcoming Presentation
+## Presentation
 
-I will be presenting "LeggoManzoni: A Multilingual Digital Edition for Translation Studies" at the ADHO Digital Humanities Conference 2025 in Lisbon, Portugal, as part of the "Comparative Literature Goes Digital" mini-conference.
+I presented "LeggoManzoni: A Multilingual Digital Edition for Translation Studies" at the ADHO Digital Humanities Conference 2025 in Lisbon, Portugal, as part of the "Comparative Literature Goes Digital" mini-conference.
 
 ## Presentation Overview
 
-This presentation will showcase the LeggoManzoni project as a case study in creating digital editions specifically designed for translation studies research and pedagogy.
+This presentation showcased the LeggoManzoni project as a case study in creating digital editions specifically designed for translation studies research and pedagogy.
 
 ## Key Topics to Cover
 

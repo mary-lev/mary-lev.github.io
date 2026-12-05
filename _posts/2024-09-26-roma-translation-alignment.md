@@ -1,5 +1,6 @@
 ---
 layout: post
+research: discept
 title: "Manual and Automatic Alignment of I Promessi Sposi: Results and Open Issues"
 date: 2024-09-26 09:00:00 +0000
 categories: conferences digital-editions

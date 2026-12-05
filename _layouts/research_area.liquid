@@ -1,0 +1,12 @@
+---
+layout: page
+---
+{{ content }}
+{% assign projects = site.projects | where: 'area', page.slug | sort: 'importance' %}
+<dl>
+  {% for project in projects %}
+    <dt><a href="{{ project.url | relative_url }}">{{ project.title }}</a></dt>
+    <dd>{{ project.question }}</dd>
+  {% endfor %}
+</dl>
+<a href="{{ '/projects/' | relative_url }}">All research areas</a>

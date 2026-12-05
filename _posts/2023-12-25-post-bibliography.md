@@ -4,7 +4,7 @@ title: Finished the article about LeggoManzoni
 date: 2023-12-25 09:56:00-0400
 description: Commentare – Leggo Manzoni. Quaranta commenti alla Quarantana
 tags: LeggoManzoni
-categories: Italian, publications
+categories: Italian publications
 related_posts: true
 related_publications: true
 featured: true

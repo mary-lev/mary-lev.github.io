@@ -2,18 +2,17 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: blank
-first_name: Maria
+title: Mariia Levchenko
+first_name: Mariia
 middle_name:
 last_name: Levchenko
 email: marylevchenko@gmail.com
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+description: Literary scholarship, digital editions and computational methods in Russian and Italian literary studies.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: NLP, machine learning, generative AI, natural language processing
-lang: en, ru # the language of your site (for example: en, fr, cn, ru, etc.)
+lang: en
+author: Mariia Levchenko
 icon: ☮️
 #⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -47,7 +46,7 @@ rss_icon: true
 # -----------------------------------------------------------------------------
 
 navbar_fixed: true
-footer_fixed: true
+footer_fixed: false
 
 # Dimensions
 max_width: 800px
@@ -59,9 +58,9 @@ max_width: 800px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: /assets/img/me.png # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Social integration
@@ -74,7 +73,7 @@ linkedin_username: maria-levchenko-39953284
 telegram_username: marylev
 scholar_userid: # your Google Scholar ID
 semanticscholar_id: # your Semantic Scholar ID
-whatsapp_number: +393518120615 # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
+whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
 orcid_id: 0009-0008-2649-0729
 medium_username: # your Medium username
 quora_username: # your Quora username
@@ -84,7 +83,7 @@ osf_id: # your OSF ID
 research_gate_profile: # your profile on ResearchGate
 scopus_id: # your profile on Scopus
 blogger_url: # your blogger URL
-work_url: # work page URL
+work_url: https://www.unibo.it/sitoweb/mariia.levchenko/en
 keybase_username: # your keybase user name
 wikidata_id: # your wikidata id
 wikipedia_id: # your wikipedia id (Case sensitive)
@@ -115,8 +114,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: just blog # blog_name will be displayed in your blog page
-blog_description: some NLP projects
+blog_name: Writing
+blog_description: Research notes, methods and conference reports
 permalink: /blog/:year/:title/
 
 # Pagination
@@ -158,6 +157,9 @@ disqus_shortname: al-folio # put your disqus shortname
 # -----------------------------------------------------------------------------
 
 collections:
+  research_areas:
+    output: true
+    permalink: /projects/areas/:name/
   news:
     defaults:
       layout: post
@@ -198,6 +200,22 @@ kramdown:
 include: ["_pages"]
 exclude:
   - bin
+  - plan.md
+  - CLAUDE.md
+  - Mariia_Levchenko_CV.pdf
+  - _review
+  - Dockerfile
+  - docker-compose.yml
+  - package.json
+  - package-lock.json
+  - purgecss.config.js
+  - README.md
+  - LICENSE
+  - conferences.txt
+  - publications.txt
+  - reports
+  - _news
+  - _pages/about_einstein.md
   - Gemfile
   - Gemfile.lock
   - vendor
@@ -257,7 +275,7 @@ jekyll-archives:
     tag: "/blog/tag/:name/"
     category: "/blog/category/:name/"
 
-display_tags: ["NLP", "word2vec", "NER", "KMeans", "classification"] # these tags will be displayed on the front page of your blog
+display_tags: ["digital-editions", "TEI", "translation-alignment", "network-analysis", "russian-poetry", "manuscripts", "Dostoevsky"] # these tags will be displayed on the front page of your blog
 #display_categories: ["talks"] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
@@ -265,8 +283,8 @@ display_tags: ["NLP", "word2vec", "NER", "KMeans", "classification"] # these tag
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Levchenko, Левченко]
+  first_name: [Mariia, Maria, Maria A., Мария]
 
   style: apa
   locale: en
@@ -292,8 +310,8 @@ scholar:
 
 # Display different badges withs stats for your publications
 enable_publication_badges:
-  altmetric: true # Altmetric badge (https://www.altmetric.com/products/altmetric-badges/)
-  dimensions: true # Dimensions badge (https://badge.dimensions.ai/)
+  altmetric: false # Altmetric badge (https://www.altmetric.com/products/altmetric-badges/)
+  dimensions: false # Dimensions badge (https://badge.dimensions.ai/)
 
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:
@@ -313,7 +331,7 @@ enable_publication_thumbnails: true
 # These are the defaults
 external_links:
   enabled: true
-  rel: external nofollow noopener
+  rel: external noopener
   target: _blank
   exclude:
 
@@ -391,11 +409,9 @@ jsonresume:
   - basics
   - work
   - education
-  - publications
-  - projects
+  - presentations
   - volunteer
   - awards
-  - certificates
   - skills
   - languages
   - interests

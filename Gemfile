@@ -24,3 +24,6 @@ group :other_plugins do
     gem 'feedjira'
     gem 'httparty'
 end
+
+# Used by jekyll-twitter-plugin. Ruby 4 ships ostruct separately.
+gem 'ostruct', require: false if RUBY_VERSION >= '4.0'

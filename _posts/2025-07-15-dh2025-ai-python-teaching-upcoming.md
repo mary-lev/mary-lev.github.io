@@ -2,18 +2,18 @@
 layout: post
 title: "AI-Supported Scaffolded Learning for Teaching Python in Digital Humanities Education"
 date: 2025-07-15 09:00:00 +0000
-categories: conferences digital-humanities education upcoming
-description: ADHO Digital Humanities Conference 2025, Lisbon, Portugal (Upcoming)
-tags: digital-humanities-education python-programming AI-assisted-learning pedagogy upcoming-talk
+categories: conferences digital-humanities education
+description: ADHO Digital Humanities Conference 2025, Lisbon, Portugal
+tags: digital-humanities-education python-programming AI-assisted-learning pedagogy
 ---
 
-## Upcoming Presentation
+## Presentation
 
-I will be presenting "AI-Supported Scaffolded Learning for Teaching Python in Digital Humanities Education" at the ADHO Digital Humanities Conference 2025 in Lisbon, Portugal.
+I presented "AI-Supported Scaffolded Learning for Teaching Python in Digital Humanities Education" at the ADHO Digital Humanities Conference 2025 in Lisbon, Portugal.
 
 ## Research Focus
 
-This presentation will explore how artificial intelligence can enhance the teaching of programming skills in digital humanities contexts, specifically focusing on Python programming instruction.
+This presentation explored how artificial intelligence can enhance the teaching of programming skills in digital humanities contexts, specifically focusing on Python programming instruction.
 
 ## Key Topics to Address
 
@@ -34,7 +34,7 @@ This presentation will explore how artificial intelligence can enhance the teach
 
 ## Research Questions
 
-The presentation will address:
+The presentation addressed:
 - How can AI tools effectively support novice programmers in humanities contexts?
 - What scaffolding strategies work best for teaching Python to humanities students?
 - How do we balance technical skill development with humanities research goals?
@@ -66,7 +66,7 @@ The ADHO Digital Humanities Conference is the premier venue for discussing innov
 
 ## Future Directions
 
-The presentation will outline:
+The presentation outlined:
 - Plans for empirical evaluation of the proposed methods
 - Collaboration opportunities with other DH educators
 - Development of open-source educational tools

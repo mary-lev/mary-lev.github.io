@@ -1,5 +1,7 @@
 ---
 layout: post
+research: leggomanzoni
+selected_writing: true
 title: "TEI Encoding as a Unified Structure for Multilingual Digital Editions"
 date: 2025-06-11 09:00:00 +0000
 categories: conferences digital-editions

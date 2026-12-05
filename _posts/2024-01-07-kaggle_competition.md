@@ -3,8 +3,8 @@ layout: post
 title: My first Kaggle competition
 date: 2024-01-07 09:56:00-0400
 description: News classification for Russian 
-tags: kaggle, classification, news, Russian
-categories: competitions, awards
+tags: kaggle classification news Russian
+categories: competitions awards
 related_posts: true
 toc:
   sidebar: left

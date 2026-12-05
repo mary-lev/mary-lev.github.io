@@ -1,24 +1,27 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href='https://mary-lev.github.io/cv'>The Digital Alchemist of the Humanities</a>
-
+subtitle: Literary scholarship and computational methods
+description: Mariia Levchenko studies Russian and Italian literature, digital editions and the transcription of historical texts.
 profile:
   align: right
   image: me.png
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>St Petersburg / Bologna</p>
-
-news: false # includes a list of news items
-latest_posts: true # includes a list of the newest posts
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+  alt: Mariia Levchenko
+selected_papers: true
+social: true
 ---
 
-Equal parts code whisperer and literary detective, Maria is a master's graduate from the University of Bologna who dances seamlessly between AI algorithms and 19th-century novels. By day, she builds intelligent learning systems that guide students through Python with scaffolded support. By night, she decodes the soul of Russian poetry using Word2Vec and aligns multilingual digital editions of *I promessi sposi* with scholarly precision.
+I am a literary scholar and software engineer, working primarily on Russian and Italian literature.
 
-She's turned historical OCR into a streamlined pipeline, made TEI sing in a web interface, and brought literary communities to life through social network analysis. Fluent in Python, English, Italian, and Russian (and probably dreaming in regex), Maria can just as easily debug a deployment pipeline as explain semantic drift in amateur poetry.
+Many of the questions literary scholars formulated a hundred years ago seem to me more interesting than those currently posed in Digital Humanities, not least because we now have the means to test them. Some of these questions require a lifetime of reading; others turn out to be surprisingly amenable to computation.
 
-*What ChatGPT knows about me - derived from our collaboration.*
+I am equally interested in the reverse problem: what happens to a philological question when we translate it into a computational task? Are we still answering the original question, and what exactly does the result allow us to claim about literature?
+
+My research ranges from textual criticism and literary history to intertextuality, stylometry and the use of artificial intelligence in literary scholarship.
+
+I am currently a doctoral researcher at the University of Bologna.
+
+[University profile]({{ site.work_url }}) · [ORCID](https://orcid.org/{{ site.orcid_id }}) · [GitHub](https://github.com/{{ site.github_username }}) · [Contact](mailto:{{ site.email }})
+
+[Follow my writing]({{ '/subscribe/' | relative_url }})

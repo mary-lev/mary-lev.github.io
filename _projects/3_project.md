@@ -1,11 +1,15 @@
 ---
-layout: page
+layout: research
 title: ALTO-to-TEI Converter
 description: Document Processing Toolkit for eScriptorium Output
 img: assets/img/alto_to_tei.png
 importance: 3
 category: work
 github: https://github.com/mary-lev/alto2tei
+slug: alto-to-tei
+area: editions
+question: How can the page structure captured during transcription be retained in a scholarly edition?
+status: Public software
 ---
 
 **ALTO-to-TEI Converter** is a comprehensive Python toolkit for converting eScriptorium ALTO XML files to TEI (Text Encoding Initiative) format, with full support for the Segmonto ontology for document structure classification. This tool bridges the gap between OCR/HTR output and structured scholarly markup.

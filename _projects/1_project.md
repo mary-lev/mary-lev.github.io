@@ -1,37 +1,34 @@
 ---
-layout: page
-title: LeggoManzoni
-description: Multilingual Digital Edition of Alessandro Manzoni's Novel "I Promessi Sposi" with Comments
+layout: research
+title: Leggo Manzoni
+description: Reading the Quarantana through forty commentaries and its translations.
 img: assets/img/13.jpg
 importance: 1
 category: work
-related_publications: true
+slug: leggomanzoni
+area: editions
+question: How does a reader compare what several commentators say about the same words in I promessi sposi?
+status: Public digital edition
+live_url: https://projects.dharc.unibo.it/leggomanzoni/
+live_label: Read the edition
+github: https://github.com/LeggoManzoni/leggomanzoni
+papers:
+- levchenko2026tei
+- levchenko2026manzoni
+- levchenko2024commentare
+- levchenko2025tei
+- levchenko2024chr
 ---
-[&#34;Leggo Manzoni: Quaranta commenti alla Quarantana&#34;](https://projects.dharc.unibo.it/leggomanzoni/) is an innovative project developed in [Bologna University](https://www.unibo.it/) and [the Digital Humanities advanced research center (DH.arc)](https://centri.unibo.it/dharc/en/research/projects-at-dh-arc) by Ersilia Russo, Beatrice Nava, Maria Levchenko and Giulia Menna, aiming to integrate digital technologies into everyday teaching practices. It provides educators with a tool for a more interactive approach to reading an Italian literature classic: Alessandro Manzoni's "The Betrothed" ("I promessi sposi").
 
-This web application stands out for its interactive interface, presenting the text of the Quarantana edition of the novel, enriched with 40 critical comments and an illustrative apparatus. The project exemplifies a digital resource for teaching, born from the collaboration between schools and universities. It aims to impart students with cross-disciplinary skills through the use of digital resources. "Leggo Manzoni" not only facilitates an understanding of the novel through various critical perspectives but also encourages deeper analysis, allowing students to actively interact with the text and comments, thereby enhancing their analytical skills.
+Ersilia Russo, Beatrice Nava, Maria Levchenko and Giulia Menna developed the edition at the University of Bologna. Readers can move from a passage of Manzoni’s novel to its illustrations and compare the readings offered by different commentators.
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/13.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    The main page of the web application.
-</div>
+{% include figure.liquid path="assets/img/13.jpg" alt="Leggo Manzoni digital edition homepage" class="img-fluid rounded" %}
 
-From a more technical point of view, the project involves the storage and processing of two distinct types of texts, both in XML format: the full text of the novel and the commentaries. In the former, carefully structured into chapters, each term is associated with a unique identifier in order to facilitate analysis and structure references to that specific term. Each commentary, on the other hand, provides two distinct features: the first allows for the identification of specific portions of the novel, linking directly to the text via individual word identifiers; the second consists of the textual flow of the actual commentary, enriched by extra-textual markup.
+## Encoding the commentary
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/14.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    The "Leggo" (Read) page of the application with text/comments alignment.
-</div>
+Each word in the edition has an XML identifier. A note can point to the words it discusses even when it also contains quotations, illustrations or bibliographic references. The reading interface uses those links to display the commentary alongside the text.
 
-Correlation between the text of the novel and the comments is achieved through an advanced search algorithm, which assigns identifiers to comments based on the XML segmentation of the original text. This process allows the automatic creation of XML files associated with each comment, ensuring a direct link to the relevant sections of the novel. Finally, the project's web platform, thanks to the dynamic conversion of these XML files, allows users to select specific chapters and authors of the comments, facilitating intuitive interaction and smooth navigation. The standard XML format, in addition to supporting the core functionality of the site, ensures effective and easier management of content versions and updates, an aspect that should always be kept in mind when designing a new digital resource {% reference levchenko2024commentare %}.
+{% include figure.liquid path="assets/img/14.jpg" alt="Text of the novel aligned with its commentary in the reading view" class="img-fluid rounded" %}
 
 {% raw %}
 

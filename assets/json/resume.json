@@ -1,12 +1,10 @@
 {
   "basics": {
-    "name": "Maria Levchenko",
-    "label": "NLP Engineer / Python Developer / AI Enthusiast",
+    "name": "Mariia Levchenko",
+    "label": "Literary scholar and software engineer",
     "image": "",
     "email": "marylevchenko@gmail.com",
-    "phone": "+39 (351) 8120615",
     "url": "https://mary-lev.github.io",
-    "summary": "NLP Researcher with PhD in Russian Language and Literature and Python development experience, uniquely blending humanities background with technological skills. Specializing in digital humanities, multilingual digital editions, and computational literary studies.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -32,64 +30,309 @@
       }
     ]
   },
+  "education": [
+    {
+      "institution": "University of Bologna",
+      "location": "Bologna, Italy",
+      "url": "https://www.unibo.it/sitoweb/mariia.levchenko/en",
+      "area": "Cultural Heritage in the Digital Ecosystem (Patrimonio culturale nell’ecosistema digitale), 41st cycle",
+      "studyType": "PhD",
+      "startDate": "2025-11-01"
+    },
+    {
+      "institution": "University of Bologna",
+      "location": "Bologna, Italy",
+      "url": "https://www.unibo.it/",
+      "area": "Digital Humanities and Digital Knowledge. Thesis: LLM-based Scaffolded Learning Framework: A Case Study in Digital Humanities Programming Education",
+      "studyType": "MA",
+      "startDate": "2022-09-18",
+      "endDate": "2025-03-28",
+      "score": "110 e lode",
+      "courses": [
+        "Natural Language Processing",
+        "Machine Learning",
+        "Open Science",
+        "Information Modeling",
+        "Knowledge Management",
+        "Network Analysis"
+      ]
+    }
+  ],
   "work": [
     {
-      "name": "EPAM Systems",
-      "position": "Data Engineer",
-      "url": "https://epam.com",
-      "startDate": "2019-12-21",
-      "endDate": "2020-12-20",
-      "summary": "EPAM Systems, Inc. is a global provider of software engineering and IT consulting services headquartered in Newtown, Pennsylvania, United States. The company has software development centers and branch offices in North America, Europe, Asia and Australia.",
+      "name": "Conservatorio di Musica «G. Frescobaldi», Ferrara (PNRR project MTNT)",
+      "position": "Adjunct lecturer",
+      "startDate": "2026-04-28",
+      "endDate": "2026-05-15",
+      "summary": "Taught a 32-hour module on TEI encoding and digital editions at the spring school in digital music publishing, using the librettos of Lorenzo Da Ponte.",
+      "url": "https://www.consfe.it/"
+    },
+    {
+      "name": "University of Bologna, Department of Classical Philology and Italian Studies (FICLIT)",
+      "position": "Research software developer (freelance contract)",
+      "startDate": "2025-09-01",
+      "endDate": "2025-09-30",
+      "summary": "Project «Leggo Manzoni / Wo Du Manzoni. Leggere I Promessi Sposi a Pechino».",
+      "url": "https://projects.dharc.unibo.it/leggomanzoni/",
       "highlights": [
-        "Developed ML model pipelines to recognise tabular data from medical articles and reports (Flask, paddleOCR)",
-        "Implemented ML model evaluation metrics for order volume prediction",
-        "Python, Flask, ML pipelines, NLP algorithms, OCR, AWS"
+        "Developed the project portal.",
+        "Programmed the commentary infrastructure (stand-off XML/TEI markup) and the translation alignment of the multilingual digital edition.",
+        "Ported the Leggo Manzoni web application to mobile."
+      ]
+    },
+    {
+      "name": "Istituto Italiano di Studi Germanici, Rome",
+      "position": "Research fellow, DiScEPT project",
+      "startDate": "2025-06-01",
+      "endDate": "2025-10-31",
+      "summary": "Supervised by Dr Hansmichael Hohenegger.",
+      "url": "https://github.com/mary-lev/bertalign-api",
+      "highlights": [
+        "Designed and developed the backend service for automatic translation alignment, returning results in XML/TEI for the platform’s frontend.",
+        "Evaluated methods for textual alignment and the comparative analysis of translations."
+      ]
+    },
+    {
+      "name": "University of Bologna, Department of Classical Philology and Italian Studies (FICLIT)",
+      "position": "Research software developer (freelance contract)",
+      "startDate": "2024-04-01",
+      "endDate": "2024-06-30",
+      "summary": "PRIN 2017 project «Manzoni online 2: manoscritti e documenti inediti, tradizione e traduzioni».",
+      "url": "https://projects.dharc.unibo.it/leggomanzoni/",
+      "highlights": [
+        "Implemented the Leggo Manzoni platform.",
+        "Revised the commentaries and their XML/TEI markup.",
+        "Revised and extended the metadata.",
+        "Developed and optimized the front end."
+      ]
+    },
+    {
+      "name": "Sobaka Pavlova",
+      "position": "Python developer",
+      "startDate": "2019-05-01",
+      "endDate": "2019-09-01",
+      "summary": "Developed software for online courses in user experience design.",
+      "url": "https://www.eduhund.ru/"
+    },
+    {
+      "name": "EPAM Systems",
+      "position": "Software Engineer",
+      "url": "https://epam.com",
+      "startDate": "2019-09-09",
+      "endDate": "2020-12-09",
+      "summary": "Life Sciences department, Moscow.",
+      "highlights": [
+        "Applied machine learning for healthcare clients in the United States and Europe.",
+        "Managed end-to-end machine learning pipelines over raw text, PDF, XLSX and SQL data, with a focus on data reliability and quality.",
+        "Prepared training data and evaluated models against business goals."
       ]
     },
     {
       "name": "Welltory Inc.",
-      "position": "Python Developer",
+      "position": "Python Backend Developer",
       "url": "https://welltory.com",
-      "startDate": "2020-12-21",
-      "endDate": "2024-01-13",
-      "summary": "Welltory is a science-based app that helps you measure your stress & energy levels and improve productivity and health. ",
+      "startDate": "2020-12-19",
+      "endDate": "2025-01-10",
+      "summary": "Health and fitness app with 8 million users.",
       "highlights": [
-        "Contributed to the development of a microservices platform (Django, PostgreSQL) for the wellness app with over 7 million users",
-        "Enhanced the message generation pipeline to improve performance and speed (Celery, Redis, RabbitMQ)",
-        "Implemented key performance metrics to facilitate consistent monitoring of system performance (Kibana/ElasticSearch, Grafana, Sentry, Kubernetes)",
-        "Created an AI-based tool to assist the QA team in accelerating the development of test cases (OpenAI API)."
-        ]
+        "Contributed to a microservices platform for generating personalized messages.",
+        "Improved the performance and speed of the message generation pipeline.",
+        "Developed key performance metrics for monitoring the system.",
+        "Built an AI-based tool that helps the QA team develop test cases."
+      ]
     },
     {
       "name": "Concordances 2.0",
       "position": "Independent Researcher",
-      "url": "https://concordance.pythonanywhere.com",
       "startDate": "2014-07-21",
       "endDate": "2019-12-20",
       "summary": "",
-      "highlights": ["Python", "web2py", "MySQL", "NLP algorithms", "word2vec", "sklearn"]
+      "highlights": [
+        "Python",
+        "web2py",
+        "MySQL",
+        "NLP algorithms",
+        "word2vec",
+        "sklearn"
+      ]
     }
   ],
-  "education": [
+  "presentations": [
     {
-      "institution": "University of Bologna, Bologna, Italy",
-      "location": "Bologna, Italy",
-      "url": "https://www.unibo.it/",
-      "area": "Digital Humanities and Digital Knowledge",
-      "studyType": "MA",
-      "startDate": "2022-09-17",
-      "endDate": "2024-12-01",
-      "score": "10",
-      "courses": ["Natural Language Processing", "Machine Learning", "Open Science", "Information Modeling", "Knowledge Management", "Network Analysis"]
-    }, 
+      "name": "Beyond Omission and Insertion: A Multi-Translation Corpus Study of I Promessi Sposi",
+      "publisher": "European Association for Digital Humanities 2026, “Linking Europe: Digital Humanities Without Borders”. Jagiellonian University, Kraków, Poland",
+      "releaseDate": "2026-09-15"
+    },
     {
-      "institution": "Herzen State Pedagogical University of Russia",
-      "location": "SPb, Russia",
-      "url": "https://www.herzen.spb.ru/",
-      "area": "Russian Language and Literature",
-      "studyType": "PhD",
-      "startDate": "2000-09-17",
-      "endDate": "2001-12-01"
+      "name": "The Landscape of Italianistica: Italian Literary Studies and Digital Humanities in Semantic Space",
+      "publisher": "XV Convegno Annuale AIUCD. Cagliari, Italy",
+      "releaseDate": "2026-06-03"
+    },
+    {
+      "name": "Negotiating Manzoni: Operationalizing Eco’s Translation Theory for a Multilingual Digital Edition",
+      "publisher": "Ereditare Eco. Umberto Eco, l’Università di Bologna e tutti i saperi del mondo. Bologna, Italy",
+      "releaseDate": "2026-05-29"
+    },
+    {
+      "name": "Stylometry or Embeddings? Authorship Attribution for Russian and Italian Poetry",
+      "publisher": "Conference of Computational Literary Studies 2026. Potsdam, Germany",
+      "releaseDate": "2026-05-28"
+    },
+    {
+      "name": "LeggoLeopardi: Building an Integrated Environment for Scholarly Editions, Translations and Genetic Editions (with Paola Italia, Beatrice Nava, Roberta Priore)",
+      "publisher": "ESTS 2026, Edition and Interpretation: 21st Annual Conference of the European Society for Textual Scholarship. Lublin, Poland",
+      "releaseDate": "2026-05-28"
+    },
+    {
+      "name": "How Surprising Is Historical Italian to Language Models? Tokenization Tax, Comprehension Tax, and a Simple Mitigation",
+      "publisher": "22nd Conference on Information and Research Science Connecting to Digital and Library Science (IRCDL). Modena, Italy",
+      "releaseDate": "2026-02-19"
+    },
+    {
+      "name": "Editare, tradurre, annotare. MDE e INTERIM (con Paola Italia e Maria Francesca Bocchi)",
+      "publisher": "Mappe e scenari per il futuro del patrimonio culturale. Tre anni di ricerche del Partenariato PNRR CHANGES. Rome, Italy",
+      "releaseDate": "2026-01-14"
+    },
+    {
+      "name": "Building Historical Corpora with Multimodal LLMs: Epistemic Gaps and Misreadings in 18th-Century Russian Books",
+      "publisher": "6th Conference on Computational Humanities Research. C²DH, University of Luxembourg",
+      "releaseDate": "2025-12-09"
+    },
+    {
+      "name": "Evaluating LLMs for Historical Document OCR: A Methodological Framework for Digital Humanities",
+      "publisher": "First Workshop on Natural Language Processing and Language Models for Digital Humanities (LM4DH 2025), RANLP. Varna, Bulgaria",
+      "releaseDate": "2025-09-11"
+    },
+    {
+      "name": "LeggoManzoni: A Multilingual Digital Edition for Translation Studies",
+      "publisher": "Comparative Literature Goes Digital, mini-conference at ADHO Digital Humanities 2025. Lisbon, Portugal",
+      "releaseDate": "2025-07-14"
+    },
+    {
+      "name": "AI-Supported Scaffolded Learning for Teaching Python in Digital Humanities Education",
+      "publisher": "ADHO Digital Humanities Conference 2025. Lisbon, Portugal",
+      "releaseDate": "2025-07-14"
+    },
+    {
+      "name": "Computational Analysis of Literary Communities: Event-Based Social Network Study of St. Petersburg 1999-2019",
+      "publisher": "4th Annual Conference of Computational Literary Studies 2025. Kraków, Poland",
+      "releaseDate": "2025-07-03"
+    },
+    {
+      "name": "TEI Encoding as a Unified Structure for Multilingual Digital Editions: The LeggoManzoni Case Study",
+      "publisher": "AIUCD 2025: 14th Annual Conference of the Association of Digital Humanities and Digital Culture. Verona, Italy",
+      "releaseDate": "2025-06-11"
+    },
+    {
+      "name": "Subject Indexing, Chatbot, and Computational Text Analysis in Zemelah.online: A Digital Archive of Soviet-Era Jewish Egodocuments",
+      "publisher": "Israeli International Conference on Digital Humanities and Social Sciences 2025. The Open University of Israel, Ra’anana, Israel",
+      "releaseDate": "2025-06-10"
+    },
+    {
+      "name": "Literary Communities in Saint Petersburg 1999-2019",
+      "publisher": "Graphs & Networks Conference 2025. Università della Svizzera italiana, Mendrisio, Switzerland",
+      "releaseDate": "2025-02-13"
+    },
+    {
+      "name": "St. Petersburg Literary Network (based on the SPbLitGuide newsletters)",
+      "publisher": "National Research and Project Seminar “Digital Humanities Projects: Models, Problems, Prospects”, DH-Russia. Moscow, Russia",
+      "releaseDate": "2025-01-31"
+    },
+    {
+      "name": "Automatic Translation Alignment Pipeline for Multilingual Digital Editions of Literary Works",
+      "publisher": "Computational Humanities Research 2024. Aarhus University, Denmark",
+      "releaseDate": "2024-12-04"
+    },
+    {
+      "name": "СтихиРу vs поэтический канон: к вопросу о количественном измерении графомании",
+      "publisher": "Графомания. Русская литература и ее границы. Institute of Russian Literature, Saint Petersburg, Russia",
+      "releaseDate": "2024-10-07"
+    },
+    {
+      "name": "Manual and Automatic Alignment of I Promessi Sposi: Results and Open Issues",
+      "publisher": "Aligned Translations for Digital Scholarly Editions: Methodologies, Methods, and Workflows. Istituto Italiano di Studi Germanici, Rome, Italy",
+      "releaseDate": "2024-09-26"
+    },
+    {
+      "name": "Mapping Literary Space: A Social Network from the Timeline of Cultural Events",
+      "publisher": "ADHO Digital Humanities Conference 2024: Reinvention & Responsibility. George Mason University, Washington, DC, USA",
+      "releaseDate": "2024-08-06"
+    },
+    {
+      "name": "Quaranta commenti alla Quarantana (Beatrice Nava, Giulia Menna, Mariia Levchenko)",
+      "publisher": "Manzoni e Leopardi in digitale. Bologna, Italy",
+      "releaseDate": "2023-09-19"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Research interests",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Artificial intelligence in humanities research",
+        "Digital scholarly editions",
+        "Historical document processing and OCR/HTR",
+        "Open science in computational humanities",
+        "Digital methods in literary studies",
+        "Automated research tools for manuscript analysis"
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Stand for Ukraine",
+      "position": "Volunteer developer",
+      "startDate": "2022-07-10",
+      "endDate": "2023-10-31",
+      "summary": "Built an asynchronous Telegram chatbot for raising funds for Ukrainian refugees (Python, asyncio/aiogram, PostgreSQL)."
+    }
+  ],
+  "languages": [
+    {
+      "language": "Russian",
+      "fluency": "Native speaker",
+      "icon": ""
+    },
+    {
+      "language": "English",
+      "fluency": "C1 (reading C2)",
+      "icon": ""
+    },
+    {
+      "language": "Italian",
+      "fluency": "B1 (comprehension)",
+      "icon": ""
+    }
+  ],
+  "skills": [
+    {
+      "name": "Text encoding and linked data",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "XML, XSLT, XPath, XQuery",
+        "TEI",
+        "RDF, SPARQL, triple stores"
+      ]
+    },
+    {
+      "name": "NLP and machine learning",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Natural language processing",
+        "Machine learning",
+        "Large language models"
+      ]
+    },
+    {
+      "name": "Software engineering",
+      "icon": "fa-solid fa-hashtag",
+      "keywords": [
+        "Python, Django, REST APIs, OpenAPI",
+        "SQL (PostgreSQL, MySQL, SQLite, SQL Server)",
+        "Microservices, Docker, Kubernetes",
+        "React, Node.js, HTML, CSS",
+        "Git, Linux"
+      ]
     }
   ],
   "certificates": [
@@ -208,66 +451,6 @@
       "summary": "Analysis of contemporary Russian poetry publishing strategies and market dynamics"
     }
   ],
-  "skills": [
-    {
-      "name": "Python",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Django / Django Rest Framework",
-        "SQL / PostgreSQL",
-        "Microservices / REST API"
-      ]
-    },
-    {
-      "name": "JavaScript",
-      "level": "Expert",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "React / Redux",
-        "Node.js / Express.js",
-        "HTML / CSS / SASS",
-        "Git / GitHub / GitLab"
-      ]
-    },
-    {
-      "name": "Machine Learning / Artificial Intelligence",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Natural Language Processing",
-        "Named Entity Recognition / Classification / Clustering",
-        "Data Analysis / Data Engineering",
-        "OpenAI / GPT-4 / LLAMA"
-      ]
-    },
-    {
-      "name": "CI/CD",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Git / GitLab CI",
-        "Docker / Kubernetes"
-      ]
-    }
-  ],
-  "languages": [
-    {
-      "language": "Russian",
-      "fluency": "Native speaker",
-      "icon": ""
-    },
-    {
-      "language": "English",
-      "fluency": "Fluent",
-      "icon": ""
-    },
-    {
-      "language": "Italian",
-      "fluency": "Intermediate",
-      "icon": ""
-    }
-  ],
   "projects": [
     {
       "name": "BertAlign API: Multilingual Sentence Alignment Service",
@@ -281,7 +464,12 @@
       "startDate": "2024-01-01",
       "endDate": "2024-12-31",
       "url": "https://github.com/mary-lev/bertalign-api",
-      "keywords": ["DiScEPT", "IISG", "multilingual", "digital editions"]
+      "keywords": [
+        "DiScEPT",
+        "IISG",
+        "multilingual",
+        "digital editions"
+      ]
     },
     {
       "name": "ALTO-to-TEI Converter: Document Processing Toolkit",
@@ -296,7 +484,12 @@
       "startDate": "2024-01-01",
       "endDate": "2024-12-31",
       "url": "https://github.com/mary-lev/alto2tei",
-      "keywords": ["TEI", "XML", "document processing", "digital humanities"]
+      "keywords": [
+        "TEI",
+        "XML",
+        "document processing",
+        "digital humanities"
+      ]
     },
     {
       "name": "Computational Analysis of Literary Communities",
@@ -311,7 +504,11 @@
       "startDate": "2023-01-01",
       "endDate": "2025-07-31",
       "url": "https://github.com/mary-lev/literary_communities",
-      "keywords": ["network analysis", "computational literary studies", "digital humanities"]
+      "keywords": [
+        "network analysis",
+        "computational literary studies",
+        "digital humanities"
+      ]
     },
     {
       "name": "LeggoManzoni: Quaranta commenti alla Quarantana",
@@ -326,7 +523,12 @@
       "startDate": "2023-05-01",
       "endDate": "2024-12-25",
       "url": "https://projects.dharc.unibo.it/leggomanzoni/",
-      "keywords": ["digital editions", "TEI", "educational technology", "multilingual"]
+      "keywords": [
+        "digital editions",
+        "TEI",
+        "educational technology",
+        "multilingual"
+      ]
     },
     {
       "name": "Zemelah.online: Soviet Jewish Egodocuments Archive",
@@ -341,7 +543,12 @@
       "startDate": "2020-01-01",
       "endDate": "2025-06-30",
       "url": "https://github.com/mary-lev/topic_modeling",
-      "keywords": ["topic modeling", "digital archives", "Jewish studies", "NLP"]
+      "keywords": [
+        "topic modeling",
+        "digital archives",
+        "Jewish studies",
+        "NLP"
+      ]
     }
   ]
 }

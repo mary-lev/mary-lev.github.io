@@ -1,5 +1,6 @@
 ---
 layout: post
+research: ner
 title:  "NER with Deeppavlov models"
 date:   2020-09-10 08:15:37 +0200
 categories: experiments

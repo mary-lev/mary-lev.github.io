@@ -76,6 +76,11 @@ layout: default
     </div>
   {% endif %}
 
+  {% assign project = site.projects | where: 'slug', page.research | first %}
+  {% if page.research and project %}
+    <p>Related research · <a href="{{ project.url | relative_url }}">{{ project.title }}</a></p>
+  {% endif %}
+
   {% if site.related_blog_posts.enabled %}
     {% if page.related_posts == null or page.related_posts %}
       {% include related_posts.liquid %}

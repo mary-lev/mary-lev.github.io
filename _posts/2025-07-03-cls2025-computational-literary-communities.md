@@ -1,15 +1,16 @@
 ---
 layout: post
+research: spblitguide
 title: "Computational Analysis of Literary Communities: Event-Based Social Network Study of St. Petersburg 1999-2019"
 date: 2025-07-03 09:00:00 +0000
-categories: conferences computational-literary-studies upcoming
-description: 4th Annual Conference of Computational Literary Studies 2025, Krakow, Poland (Upcoming)
-tags: computational-literary-studies social-network-analysis event-based-analysis Saint-Petersburg upcoming-talk
+categories: conferences computational-literary-studies
+description: 4th Annual Conference of Computational Literary Studies 2025, Krakow, Poland
+tags: computational-literary-studies social-network-analysis event-based-analysis Saint-Petersburg
 ---
 
-## Upcoming Presentation
+## Presentation
 
-I will be presenting my research on Saint Petersburg's literary ecosystem at the 4th Annual Conference of Computational Literary Studies 2025 in Krakow, Poland. This study analyzes 20 years of literary community formation through a unique computational approach based on cultural event participation.
+I presented my research on Saint Petersburg's literary ecosystem at the 4th Annual Conference of Computational Literary Studies 2025 in Krakow, Poland. This study analyzes 20 years of literary community formation through a unique computational approach based on cultural event participation.
 
 ## Research Overview
 
