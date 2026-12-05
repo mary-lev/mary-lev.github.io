@@ -7,9 +7,6 @@ importance: 4
 category: work
 github: https://github.com/mary-lev/historical-ocr-analysis
 slug: historical-ocr
-area: ai
-question: When a transcription looks plausible, has the model preserved the spelling on the page?
-status: Public benchmark and published evaluations
 featured_research: true
 live_url: https://mary-lev.github.io/historical-ocr-analysis/
 live_label: Compare page images and transcriptions

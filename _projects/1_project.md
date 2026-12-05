@@ -6,9 +6,6 @@ img: assets/img/13.jpg
 importance: 1
 category: work
 slug: leggomanzoni
-area: editions
-question: How does a reader compare what several commentators say about the same words in I promessi sposi?
-status: Public digital edition
 live_url: https://projects.dharc.unibo.it/leggomanzoni/
 live_label: Read the edition
 github: https://github.com/LeggoManzoni/leggomanzoni

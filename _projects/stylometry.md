@@ -1,12 +1,10 @@
 ---
 layout: research
+img: assets/img/stylometry.png
 title: Authorship attribution in Russian and Italian poetry
 slug: stylometry
-area: theory
 importance: 2
 description: Comparing stylometry and embeddings across two poetry corpora.
-question: Which features of a poem allow a model to distinguish one poet from another?
-status: Published journal article with public data and code
 github: https://github.com/mary-lev/stylometry_or_embeddings
 data_url: https://doi.org/10.5281/zenodo.18260458
 papers:

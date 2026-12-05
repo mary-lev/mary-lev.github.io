@@ -1,12 +1,10 @@
 ---
 layout: research
+img: assets/img/intertextuality.png
 title: Intertextuality in Russian poetry
 slug: intertextuality
-area: theory
 importance: 3
 description: Following motifs and quotations across poems.
-question: How does the meaning of a recurring motif change when the reader follows it back to the whole poem?
-status: Historical digital project, begun in 1999
 live_url: https://www.ruthenia.ru/60s/hypertext/index.htm
 live_label: Read the Russian hypertext
 papers:

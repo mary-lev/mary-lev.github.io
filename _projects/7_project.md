@@ -7,9 +7,6 @@ importance: 7
 category: work
 github: https://github.com/mary-lev/bertalign-api
 slug: discept
-area: editions
-question: How can an editor link corresponding passages when a translator splits or joins sentences?
-status: Public software component
 ---
 
 DiScEPT develops tools for multilingual scholarly editions at the Istituto Italiano di Studi Germanici. Its BertAlign service proposes correspondences between passages in a source text and a translation.

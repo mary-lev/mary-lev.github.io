@@ -114,7 +114,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Writing
-blog_description: Research notes, methods and conference reports
+blog_description:
 permalink: /blog/:year/:title/
 
 # Pagination
@@ -156,9 +156,6 @@ disqus_shortname: al-folio # put your disqus shortname
 # -----------------------------------------------------------------------------
 
 collections:
-  research_areas:
-    output: true
-    permalink: /projects/areas/:name/
   news:
     defaults:
       layout: post

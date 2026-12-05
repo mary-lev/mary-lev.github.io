@@ -6,9 +6,6 @@ img: assets/img/15.jpg
 importance: 2
 category: work
 slug: spblitguide
-area: history
-question: Which literary communities become visible when we trace who appeared together, and where?
-status: Published dataset and journal article
 live_url: https://spblitguide.streamlit.app/
 live_label: Explore the literary events
 data_url: https://doi.org/10.5281/zenodo.13753154

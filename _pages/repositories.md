@@ -2,7 +2,6 @@
 layout: page
 title: Resources
 permalink: /repositories/
-description: Digital editions, visualizations, datasets and research software to read or reuse.
 nav: true
 nav_order: 4
 ---

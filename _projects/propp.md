@@ -5,10 +5,7 @@ slug: propp
 translations:
   en: /projects/propp/
   ru: /ru/projects/propp/
-area: theory
 description: A bilingual guide to the structure of the Russian wonder tale.
-question: What stays the same when different characters perform the same action in a tale?
-status: Public interactive companion, 2026
 importance: 0
 featured_research: true
 live_url: https://propp-morphology.github.io/

@@ -2,7 +2,6 @@
 layout: about
 title: About
 permalink: /
-subtitle: Literary scholarship and computational methods
 description: Mariia Levchenko studies Russian and Italian literature, digital editions and the transcription of historical texts.
 profile:
   align: right
@@ -23,5 +22,3 @@ My research ranges from textual criticism and literary history to intertextualit
 I am currently a doctoral researcher at the University of Bologna.
 
 [University profile]({{ site.work_url }}) · [ORCID](https://orcid.org/{{ site.orcid_id }}) · [GitHub](https://github.com/{{ site.github_username }}) · [Contact](mailto:{{ site.email }})
-
-[Follow my writing]({{ '/subscribe/' | relative_url }})
