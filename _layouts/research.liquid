@@ -4,25 +4,47 @@ layout: page
 <h2>Research question</h2>
 <p>{{ page.question }}</p>
 {{ content }}
-{% if page.status %}<p><strong>Project status</strong> · {{ page.status }}</p>{% endif %}
+{% if page.status %}
+  <p><strong>Project status</strong> · {{ page.status }}</p>
+{% endif %}
 {% if page.live_url or page.github or page.data_url %}
   <h2>Resources</h2>
   <ul>
-    {% if page.live_url %}<li><a href="{{ page.live_url }}">{{ page.live_label | default: 'Open the resource' }}</a></li>{% endif %}
-    {% if page.data_url %}<li><a href="{{ page.data_url }}">Dataset and citation</a></li>{% endif %}
-    {% if page.github %}<li><a href="{{ page.github }}">Source code and documentation</a></li>{% endif %}
+    {% if page.live_url %}
+      <li>
+        <a href="{{ page.live_url }}">{{ page.live_label | default: 'Open the resource' }}</a>
+      </li>
+    {% endif %}
+    {% if page.data_url %}
+      <li><a href="{{ page.data_url }}">Dataset and citation</a></li>
+    {% endif %}
+    {% if page.github %}
+      <li><a href="{{ page.github }}">Source code and documentation</a></li>
+    {% endif %}
   </ul>
 {% endif %}
 {% if page.papers %}
   <h2>Publications and citation</h2>
   <div class="publications">
-    {% for key in page.papers %}{% bibliography --group_by none --query @*[key={{key}}] %}{% endfor %}
+    {% for key in page.papers -%}
+      {%- bibliography --group_by none --query @*[key={{key}}] -%}
+    {%- endfor %}
   </div>
 {% endif %}
 {% assign related = site.posts | where: 'research', page.slug %}
 {% if related.size > 0 %}
   <h2>Related writing</h2>
-  <ul>{% for post in related %}<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endfor %}</ul>
+  <ul>
+    {% for post in related %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </li>
+    {% endfor %}
+  </ul>
 {% endif %}
 {% assign area = site.research_areas | where: 'slug', page.area | first %}
-{% if area %}<p><a href="{{ area.url | relative_url }}">{{ area.title }}</a> · <a href="{{ '/projects/' | relative_url }}">All research</a></p>{% endif %}
+{% if area %}
+  <p>
+    <a href="{{ area.url | relative_url }}">{{ area.title }}</a> · <a href="{{ '/projects/' | relative_url }}">All research</a>
+  </p>
+{% endif %}

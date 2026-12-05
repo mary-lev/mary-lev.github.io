@@ -18,11 +18,13 @@ Zemelah.online is a digital archive preserving and analyzing Soviet-era Jewish e
 Beginning in late 2020, the project has evolved significantly alongside rapid developments in Large Language Models since 2023:
 
 ### Initial Phase (2020-2023)
+
 - Systematic document processing and qualitative text analysis
 - Manual indexing of key entities (locations, persons, organizations)
 - Thematic content indexing covering Jewish-specific and universal subjects
 
 ### AI Integration Phase (2023-present)
+
 - **Markup editor** with pre-annotation using Claude and fixed tag sets
 - **GPT-powered chatbot** enabling thematic queries and text fragment retrieval
 - **Computational text analysis** using multiple methodological approaches
@@ -30,19 +32,22 @@ Beginning in late 2020, the project has evolved significantly alongside rapid de
 ## Computational Analysis Methods
 
 ### Topic Modeling with LDA
+
 Using Latent Dirichlet Allocation, we identified **8 distinct thematic clusters** in Soviet Jewish narratives:
 
 - **Family/Childhood** (20.96% - most prevalent theme)
 - **Personal Correspondence**
-- **Soviet Jewish Experience** 
+- **Soviet Jewish Experience**
 - **Military/Navy Life**
 - **War/Holocaust narratives**
 - **Professional/Medical narratives**
 
 ### Key Finding: Narrative Separation
+
 A statistically significant **negative correlation (-0.32)** between Family/Childhood narratives and Soviet Jewish Experience topics reveals a compelling narrative strategy: authors tend to separate intimate family memories from institutional/political experiences, creating distinct storytelling modes that reflect complex navigation of private and public spheres in Soviet Jewish life.
 
 ### Technical Implementation
+
 - **Russian-specific preprocessing**: Modified stopword lists for memoir narratives
 - **pymorphy2** for Russian lemmatization
 - **Optimal parameters**: 8 topics with document-topic prior (alpha) of 0.1 and topic-word prior (beta) of 0.01
@@ -57,6 +62,7 @@ A statistically significant **negative correlation (-0.32)** between Family/Chil
 ## Research Impact
 
 This project demonstrates how "ordinary" Soviet Jews documented their experiences, providing computational insights into:
+
 - Narrative strategies in historical ego-documents
 - Private vs. public sphere navigation in Soviet Jewish life
 - Emotional and semantic patterns in memoir writing

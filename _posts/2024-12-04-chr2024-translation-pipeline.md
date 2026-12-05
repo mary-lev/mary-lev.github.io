@@ -26,6 +26,7 @@ The pipeline integrates several computational methods:
 ## Case Study: I Promessi Sposi
 
 The methodology was tested on Alessandro Manzoni's "I Promessi Sposi" and its translations, demonstrating:
+
 - Effectiveness across different language pairs
 - Handling of structural variations between editions
 - Integration with existing digital edition frameworks

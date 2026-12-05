@@ -24,6 +24,7 @@ The presentation examined both manual and automatic approaches to aligning diffe
 ## Technical Challenges
 
 The work highlighted several persistent challenges in translation alignment:
+
 - Handling different text structures across languages
 - Managing varying levels of textual correspondence
 - Balancing accuracy with processing efficiency

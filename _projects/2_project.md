@@ -14,8 +14,8 @@ live_label: Explore the literary events
 data_url: https://doi.org/10.5281/zenodo.13753154
 github: https://github.com/mary-lev/spblitguide
 papers:
-- levchenko2025computational
-- levchenko_2023_10086515
+  - levchenko2025computational
+  - levchenko_2023_10086515
 ---
 
 Daria Sukhovey’s [SPbLitGuide newsletters](https://isvoe.ru/spblitgid/) recorded readings and other literary events across the city. Two decades of listings make it possible to trace venues and connections between writers who shared a stage.

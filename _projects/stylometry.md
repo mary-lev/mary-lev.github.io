@@ -10,7 +10,7 @@ status: Published journal article with public data and code
 github: https://github.com/mary-lev/stylometry_or_embeddings
 data_url: https://doi.org/10.5281/zenodo.18260458
 papers:
-- levchenko2026stylometry
+  - levchenko2026stylometry
 ---
 
 The study compares poems by 29 Russian and 52 Italian poets. It measures how much information about authorship remains in an embedding after accounting for features such as recurring character sequences and pairs of words.

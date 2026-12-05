@@ -28,12 +28,14 @@ The project was inspired by **Robin Brooks'** observations highlighting unusual 
 ## 🔍 Research Questions
 
 ### Primary Objectives
+
 1. **Trend Analysis**: What changes occurred in EU imports/exports since February 2022, particularly through intermediary countries?
 2. **Statistical Significance**: Are observed changes statistically significant and linked to sanctions timeline?
 3. **Data Verification**: How well does EU data match with open data from Kyrgyzstan and Russia?
 4. **Circumvention Detection**: What discrepancies exist that could indicate sanctions evasion?
 
 ### Analytical Goals
+
 - **Historical Baseline Detection**: Establish pre-sanctions trade patterns
 - **Anomaly Identification**: Detect unusual post-2022 trade behaviors
 - **Trade Redirection Quantification**: Measure extent of trade rerouting
@@ -43,15 +45,16 @@ The project was inspired by **Robin Brooks'** observations highlighting unusual 
 
 ### Anomalous Export Growth (EU to Intermediary Countries)
 
-| Country | Growth Rate | Geopolitical Context |
-|---------|-------------|---------------------|
-| **Kyrgyzstan** | **+344.8%** | EAEU member, close Russia ties |
-| **Armenia** | **+148.9%** | EAEU member, regional hub |
-| **Trinidad and Tobago** | **+122.6%** | Caribbean trade gateway |
-| **Kazakhstan** | **+88.6%** | Major Central Asian economy |
-| **Uzbekistan** | **+63.8%** | Regional economic partner |
+| Country                 | Growth Rate | Geopolitical Context           |
+| ----------------------- | ----------- | ------------------------------ |
+| **Kyrgyzstan**          | **+344.8%** | EAEU member, close Russia ties |
+| **Armenia**             | **+148.9%** | EAEU member, regional hub      |
+| **Trinidad and Tobago** | **+122.6%** | Caribbean trade gateway        |
+| **Kazakhstan**          | **+88.6%**  | Major Central Asian economy    |
+| **Uzbekistan**          | **+63.8%**  | Regional economic partner      |
 
 ### Statistical Significance
+
 - **Timeline Correlation**: Trade surges align precisely with sanctions implementation
 - **Magnitude Assessment**: Growth rates far exceed historical variations
 - **Geopolitical Patterns**: Countries with strong Russia ties show highest increases
@@ -60,18 +63,21 @@ The project was inspired by **Robin Brooks'** observations highlighting unusual 
 ## 🛠️ Technical Implementation
 
 ### Streamlit Application Architecture
+
 - **Interactive Dashboard**: Real-time data exploration and visualization
 - **Multi-source Integration**: Eurostat, national statistical agencies
 - **Statistical Analysis**: Trend detection, anomaly identification
 - **Comparative Analytics**: Cross-country and temporal comparisons
 
 ### Data Sources
+
 - **Eurostat**: Primary EU trade statistics
 - **National Agencies**: Kyrgyzstan, Armenia, Russia statistical data
 - **Time Series Analysis**: Pre- and post-sanctions comparison
 - **Cross-validation**: Multiple source verification
 
 ### Key Features
+
 - **Historical Baseline Analysis**: Pre-2022 trade pattern establishment
 - **Anomaly Detection**: Statistical identification of unusual patterns
 - **Interactive Visualization**: Dynamic charts and geographic mapping
@@ -80,18 +86,21 @@ The project was inspired by **Robin Brooks'** observations highlighting unusual 
 ## 🔬 Analytical Methodology
 
 ### Statistical Approaches
+
 - **Time Series Analysis**: Seasonal decomposition and trend extraction
 - **Change Point Detection**: Identifying structural breaks in trade data
 - **Comparative Analysis**: Year-over-year and baseline comparisons
 - **Correlation Studies**: Sanctions timeline vs. trade pattern changes
 
 ### Data Validation
+
 - **Cross-source Verification**: Multiple data source comparison
 - **Consistency Checking**: Bilateral trade flow matching
 - **Quality Assessment**: Data completeness and reliability evaluation
 - **Outlier Analysis**: Extreme value identification and investigation
 
 ### Geographic Analysis
+
 - **Trade Route Mapping**: Visualization of redirection patterns
 - **Proximity Analysis**: Geographic and economic distance factors
 - **Hub Identification**: Key intermediary country roles
@@ -100,18 +109,21 @@ The project was inspired by **Robin Brooks'** observations highlighting unusual 
 ## 📈 Interactive Dashboard Features
 
 ### Core Analytical Tools
+
 - **Trade Flow Visualization**: Interactive charts showing export/import trends
 - **Country Comparison**: Side-by-side analysis of multiple countries
 - **Timeline Analysis**: Sanctions implementation impact visualization
 - **Growth Rate Calculators**: Percentage change and statistical significance
 
 ### Data Exploration
+
 - **Filtering Capabilities**: Time period, country, commodity selection
 - **Drill-down Analysis**: Detailed investigation of specific patterns
 - **Export Controls**: Focus on sanctioned goods and technologies
 - **Correlation Matrices**: Relationship identification between variables
 
 ### Reporting Features
+
 - **Automated Insights**: Key findings and trend summaries
 - **Statistical Reports**: Significance testing and confidence intervals
 - **Comparative Dashboards**: Multi-country performance analysis
@@ -120,12 +132,14 @@ The project was inspired by **Robin Brooks'** observations highlighting unusual 
 ## 🌍 Geopolitical Implications
 
 ### Sanctions Effectiveness
+
 - **Circumvention Evidence**: Statistical indicators of trade rerouting
 - **Economic Impact Assessment**: Actual vs. intended sanctions effects
 - **Policy Recommendations**: Data-driven insights for sanctions improvement
 - **Monitoring Framework**: Ongoing surveillance methodology
 
 ### Regional Trade Dynamics
+
 - **EAEU Integration**: Eurasian Economic Union role in trade redirection
 - **Central Asian Hub**: Regional countries as intermediary bridges
 - **Supply Chain Adaptation**: Russian economy's resilience mechanisms
@@ -134,12 +148,14 @@ The project was inspired by **Robin Brooks'** observations highlighting unusual 
 ## 🎓 Academic and Policy Impact
 
 ### Research Contributions
+
 - **Empirical Evidence**: Quantitative analysis of sanctions circumvention
 - **Methodological Innovation**: Multi-source data integration approaches
 - **Policy Analysis**: Evidence-based sanctions effectiveness assessment
 - **Economic Geography**: Trade redirection pattern documentation
 
 ### Practical Applications
+
 - **Policy Making**: Informed sanctions design and implementation
 - **Compliance Monitoring**: Automated detection of suspicious patterns
 - **Economic Analysis**: Trade relationship evolution tracking
@@ -148,18 +164,21 @@ The project was inspired by **Robin Brooks'** observations highlighting unusual 
 ## 💻 Technical Stack
 
 ### Data Processing
+
 - **Python**: Core analytical programming language
 - **Pandas**: Data manipulation and analysis
 - **NumPy**: Statistical computing and numerical analysis
 - **Streamlit**: Interactive web application framework
 
 ### Visualization
+
 - **Plotly**: Interactive charts and geographic mapping
 - **Matplotlib/Seaborn**: Statistical visualization
 - **Folium**: Geographic mapping and spatial analysis
 - **Altair**: Declarative statistical visualization
 
 ### Deployment
+
 - **Streamlit Cloud**: Web application hosting
 - **GitHub Integration**: Version control and automated deployment
 - **Data Pipeline**: Automated data updates and processing
@@ -168,6 +187,7 @@ The project was inspired by **Robin Brooks'** observations highlighting unusual 
 ## 🚀 Getting Started
 
 ### Installation Process
+
 ```bash
 # Clone repository
 git clone https://github.com/mary-lev/eu-export-sanctions.git
@@ -184,6 +204,7 @@ streamlit run Home.py
 ```
 
 ### Application Access
+
 - **Local Development**: http://localhost:8501
 - **Web Interface**: Automatic browser launch
 - **Interactive Features**: Real-time data exploration

@@ -4,14 +4,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a Jekyll-based academic portfolio website built with the al-folio theme. It showcases NLP research, projects, publications, and blog posts for Maria Levchenko, an NLP Engineer/Python Developer. The site is hosted on GitHub Pages and includes features like academic CV, project galleries, blog posts, and bibliography management.
+This is a Jekyll-based academic portfolio website built with the al-folio theme. It presents the research of Mariia Levchenko, a literary scholar and software engineer and doctoral researcher at the University of Bologna, organized around four research areas (`_research_areas/`), with projects, publications, writing and a CV. The site is hosted on GitHub Pages and includes features like academic CV, project galleries, blog posts, and bibliography management.
 
 ## Architecture
 
 - **Jekyll Static Site Generator**: Uses Jekyll with al-folio theme for academic portfolios
-- **Content Organization**: 
+- **Content Organization**:
   - `_pages/`: Main site pages (about, CV, projects, publications, blog)
-  - `_posts/`: Blog posts about NLP projects and research
+  - `_posts/`: Writing: talks, research notes and older technical posts
   - `_projects/`: Individual project showcases
   - `_data/`: Structured data (CV info, repositories, venues)
   - `_bibliography/`: Academic papers and citations
@@ -22,6 +22,7 @@ This is a Jekyll-based academic portfolio website built with the al-folio theme.
 ## Development Commands
 
 ### Local Development
+
 ```bash
 # Install dependencies
 bundle install
@@ -34,6 +35,7 @@ bundle exec jekyll build
 ```
 
 ### Docker Development
+
 ```bash
 # Run with Docker Compose
 docker-compose up
@@ -43,6 +45,7 @@ docker-compose up
 ```
 
 ### Code Formatting
+
 ```bash
 # Format Liquid templates and HTML
 npx prettier --write "**/*.{html,liquid}" --plugin=@shopify/prettier-plugin-liquid
@@ -58,15 +61,16 @@ npx prettier --write "**/*.{html,liquid}" --plugin=@shopify/prettier-plugin-liqu
 
 ## Content Types
 
-- **Blog posts**: Markdown files in `_posts/` focusing on NLP projects, corpus linguistics, ML competitions
+- **Blog posts**: Markdown files in `_posts/` (the "Writing" section); the tag links shown on the Writing page are set by `display_tags` in `_config.yml`
 - **Projects**: Individual project pages with images and descriptions
 - **Publications**: Managed via BibTeX files in `_bibliography/`
-- **CV data**: YAML format in `_data/cv.yml`
+- **CV data**: JSON Resume format in `assets/json/resume.json` (sections listed under `jsonresume:` in `_config.yml`). Never add a phone number or private address.
 - **Jupyter notebooks**: Integrated display of `.ipynb` files for data science projects
 
 ## Theme Customization
 
 The site uses the al-folio academic theme with customizations:
+
 - Custom SCSS variables and overrides in `_sass/`
 - Academic-focused layouts in `_layouts/`
 - Specialized includes for CV sections, publications, projects

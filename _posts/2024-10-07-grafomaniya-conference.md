@@ -24,6 +24,7 @@ The study compared texts from Стихи.ру (Stihi.ru), a popular Russian poet
 ## Key Findings
 
 The research explored whether computational methods can identify markers that distinguish between:
+
 - Canonical Russian poetry from the literary tradition
 - Contemporary poetry published on digital platforms
 - The boundaries and overlaps between these categories
@@ -31,6 +32,7 @@ The research explored whether computational methods can identify markers that di
 ## Theoretical Implications
 
 The presentation examined the broader theoretical questions around:
+
 - Digital humanities approaches to literary value assessment
 - The role of computational methods in literary criticism
 - Challenges in defining and measuring literary quality

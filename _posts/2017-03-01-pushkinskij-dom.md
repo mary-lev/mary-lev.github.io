@@ -1,11 +1,12 @@
 ---
 layout: post
-title:  "Comparative Analysis of the Manuscripts of 'Моление Даниила Заточника' Based on Vector Proximity"
-date:   2017-03-01 08:05:37 +0200
+title: "Comparative Analysis of the Manuscripts of 'Моление Даниила Заточника' Based on Vector Proximity"
+date: 2017-03-01 08:05:37 +0200
 categories: NLP experiments talks&projects
 description: The Pushkinsky House (Saint-Petersburg), 1st March 2017
 tags: word2vec stemmata KMeans
 ---
+
 In a recent presentation at the Department of Old Russian Literature of The Pushkinsky House (Institute of Russian Literature), we presented our project explored a novel vector-based approach to the stemma codicum of "Моление Даниила Заточника". This project aimed to map the genealogical relationships of its witnesses using computational methods.
 
 Elena Ripinskaya, a PhD candidate at the Institute of Russian Literature, provided the foundational material and the project's aim. She compiled a comprehensive table documenting the variations in each line across 11 manuscripts, setting the stage for in-depth textual analysis.

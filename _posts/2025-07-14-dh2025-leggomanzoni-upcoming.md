@@ -18,16 +18,19 @@ This presentation showcased the LeggoManzoni project as a case study in creating
 ## Key Topics to Cover
 
 ### Multilingual Edition Design
+
 - **Parallel text presentation**: Side-by-side viewing of original and translations
 - **Translation alignment**: Precise correspondence between text segments
 - **Comparative analysis tools**: Features for examining translation choices
 
 ### Translation Studies Applications
+
 - **Pedagogical uses**: Teaching translation through digital tools
 - **Research support**: Tools for translation scholars and researchers
 - **Comparative methodology**: New approaches to analyzing translation patterns
 
 ### Technical Implementation
+
 - **TEI encoding strategies**: Structured markup for multilingual content
 - **User interface design**: Optimizing the reading and research experience
 - **Sustainability considerations**: Long-term preservation and access
@@ -35,6 +38,7 @@ This presentation showcased the LeggoManzoni project as a case study in creating
 ## Research Significance
 
 The project addresses several key challenges in digital humanities and translation studies:
+
 - Creating truly multilingual digital scholarly editions
 - Supporting comparative literature research with digital tools
 - Bridging the gap between digital humanities and translation studies
@@ -47,6 +51,7 @@ The "Comparative Literature Goes Digital" mini-conference brings together schola
 ## Expected Outcomes
 
 This presentation aims to:
+
 - Demonstrate practical applications of digital editions in translation studies
 - Share methodological insights for multilingual digital projects
 - Foster collaboration between digital humanities and translation studies communities

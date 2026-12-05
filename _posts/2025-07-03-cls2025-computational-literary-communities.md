@@ -21,17 +21,20 @@ The study processes **15,012 cultural events** involving **11,777 participants**
 ## Major Findings
 
 ### Network Structure
+
 - **10,656 participants** connected by **106,127 relationships**
 - **49 distinct communities** identified through algorithmic analysis
 - High clustering coefficient (0.753) indicates tight local groups
 - Several communities map precisely onto known aesthetic schools (experimental avant-garde, literary traditionalists, "new prose" movement)
 
 ### Historical Periods
+
 1. **Post-Soviet transformation (1999-2009)**: Integration of unofficial literature into public visibility
-2. **Commercial expansion (2010-2013)**: Dramatic growth in venues and events, rise of bookstore chains as cultural spaces  
+2. **Commercial expansion (2010-2013)**: Dramatic growth in venues and events, rise of bookstore chains as cultural spaces
 3. **Economic adaptation (2014-2019)**: Resilience despite economic pressures, diversification of venue types
 
 ### Spatial Patterns
+
 - **Geographic concentration** in Saint Petersburg's historic center
 - **Community-specific venue preferences**: experimental poets favor alternative spaces, traditionalists use established institutions
 - **Career trajectories** visible through authors' migration from alternative to mainstream venues
@@ -39,6 +42,7 @@ The study processes **15,012 cultural events** involving **11,777 participants**
 ## Methodological Innovation
 
 This **event-based approach** offers unique advantages:
+
 - Captures **ephemeral interactions** that leave few textual traces
 - Reveals **hidden figures** (organizers, moderators) essential to literary networks
 - Maps **concrete geographies** and temporal rhythms of literary engagement

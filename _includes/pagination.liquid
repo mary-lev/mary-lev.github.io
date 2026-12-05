@@ -6,7 +6,15 @@
       {% endif %}
       {% for trail in paginator.page_trail %}
         <li class="page-item {% if paginator.page == trail.num %}active{% endif %}">
-          <a class="page-link" href="{{ trail.path | relative_url }}"{% if paginator.page == trail.num %} aria-current="page"{% endif %}>{{ trail.num }}</a>
+          <a
+            class="page-link"
+            href="{{ trail.path | relative_url }}"
+            {% if paginator.page == trail.num %}
+              aria-current="page"
+            {% endif %}
+          >
+            {{- trail.num -}}
+          </a>
         </li>
       {% endfor %}
       {% if paginator.next_page %}

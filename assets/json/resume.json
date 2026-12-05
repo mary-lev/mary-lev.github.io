@@ -147,14 +147,7 @@
       "startDate": "2014-07-21",
       "endDate": "2019-12-20",
       "summary": "",
-      "highlights": [
-        "Python",
-        "web2py",
-        "MySQL",
-        "NLP algorithms",
-        "word2vec",
-        "sklearn"
-      ]
+      "highlights": ["Python", "web2py", "MySQL", "NLP algorithms", "word2vec", "sklearn"]
     }
   ],
   "presentations": [
@@ -308,20 +301,12 @@
     {
       "name": "Text encoding and linked data",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "XML, XSLT, XPath, XQuery",
-        "TEI",
-        "RDF, SPARQL, triple stores"
-      ]
+      "keywords": ["XML, XSLT, XPath, XQuery", "TEI", "RDF, SPARQL, triple stores"]
     },
     {
       "name": "NLP and machine learning",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Natural language processing",
-        "Machine learning",
-        "Large language models"
-      ]
+      "keywords": ["Natural language processing", "Machine learning", "Large language models"]
     },
     {
       "name": "Software engineering",
@@ -464,12 +449,7 @@
       "startDate": "2024-01-01",
       "endDate": "2024-12-31",
       "url": "https://github.com/mary-lev/bertalign-api",
-      "keywords": [
-        "DiScEPT",
-        "IISG",
-        "multilingual",
-        "digital editions"
-      ]
+      "keywords": ["DiScEPT", "IISG", "multilingual", "digital editions"]
     },
     {
       "name": "ALTO-to-TEI Converter: Document Processing Toolkit",
@@ -484,12 +464,7 @@
       "startDate": "2024-01-01",
       "endDate": "2024-12-31",
       "url": "https://github.com/mary-lev/alto2tei",
-      "keywords": [
-        "TEI",
-        "XML",
-        "document processing",
-        "digital humanities"
-      ]
+      "keywords": ["TEI", "XML", "document processing", "digital humanities"]
     },
     {
       "name": "Computational Analysis of Literary Communities",
@@ -504,11 +479,7 @@
       "startDate": "2023-01-01",
       "endDate": "2025-07-31",
       "url": "https://github.com/mary-lev/literary_communities",
-      "keywords": [
-        "network analysis",
-        "computational literary studies",
-        "digital humanities"
-      ]
+      "keywords": ["network analysis", "computational literary studies", "digital humanities"]
     },
     {
       "name": "LeggoManzoni: Quaranta commenti alla Quarantana",
@@ -523,12 +494,7 @@
       "startDate": "2023-05-01",
       "endDate": "2024-12-25",
       "url": "https://projects.dharc.unibo.it/leggomanzoni/",
-      "keywords": [
-        "digital editions",
-        "TEI",
-        "educational technology",
-        "multilingual"
-      ]
+      "keywords": ["digital editions", "TEI", "educational technology", "multilingual"]
     },
     {
       "name": "Zemelah.online: Soviet Jewish Egodocuments Archive",
@@ -543,12 +509,7 @@
       "startDate": "2020-01-01",
       "endDate": "2025-06-30",
       "url": "https://github.com/mary-lev/topic_modeling",
-      "keywords": [
-        "topic modeling",
-        "digital archives",
-        "Jewish studies",
-        "NLP"
-      ]
+      "keywords": ["topic modeling", "digital archives", "Jewish studies", "NLP"]
     }
   ]
 }

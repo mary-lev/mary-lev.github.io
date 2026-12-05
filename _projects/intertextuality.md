@@ -10,9 +10,9 @@ status: Historical digital project, begun in 1999
 live_url: https://www.ruthenia.ru/60s/hypertext/index.htm
 live_label: Read the Russian hypertext
 papers:
-- levchenko1998pushtorg
+  - levchenko1998pushtorg
 ---
 
-*Russian Poetry of the 1960s as Hypertext* arranges passages from different poets by motif. Each quotation leads back to its poem, allowing readers to test a proposed connection in context.
+_Russian Poetry of the 1960s as Hypertext_ arranges passages from different poets by motif. Each quotation leads back to its poem, allowing readers to test a proposed connection in context.
 
-An earlier close reading of Ilya Selvinsky’s verse novel *Pushtorg* traced its dialogue with Byron, Pushkin and Mayakovsky.
+An earlier close reading of Ilya Selvinsky’s verse novel _Pushtorg_ traced its dialogue with Byron, Pushkin and Mayakovsky.

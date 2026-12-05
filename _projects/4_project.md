@@ -14,8 +14,8 @@ featured_research: true
 live_url: https://mary-lev.github.io/historical-ocr-analysis/
 live_label: Compare page images and transcriptions
 papers:
-- levchenko2025corpora
-- levchenko2025ocr
+  - levchenko2025corpora
+  - levchenko2025ocr
 ---
 
 Russian books printed in civil type preserve spellings that differ from both modern Russian and older Slavonic writing. A transcription can lose that evidence even when a reader would recognize every word.
