@@ -13,11 +13,11 @@ live_url: https://projects.dharc.unibo.it/leggomanzoni/
 live_label: Read the edition
 github: https://github.com/LeggoManzoni/leggomanzoni
 papers:
-- levchenko2026tei
-- levchenko2026manzoni
-- levchenko2024commentare
-- levchenko2025tei
-- levchenko2024chr
+  - levchenko2026tei
+  - levchenko2026manzoni
+  - levchenko2024commentare
+  - levchenko2025tei
+  - levchenko2024chr
 ---
 
 Ersilia Russo, Beatrice Nava, Maria Levchenko and Giulia Menna developed the edition at the University of Bologna. Readers can move from a passage of Manzoni’s novel to its illustrations and compare the readings offered by different commentators.

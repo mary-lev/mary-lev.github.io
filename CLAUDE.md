@@ -9,7 +9,7 @@ This is a Jekyll-based academic portfolio website built with the al-folio theme.
 ## Architecture
 
 - **Jekyll Static Site Generator**: Uses Jekyll with al-folio theme for academic portfolios
-- **Content Organization**: 
+- **Content Organization**:
   - `_pages/`: Main site pages (about, CV, projects, publications, blog)
   - `_posts/`: Blog posts about NLP projects and research
   - `_projects/`: Individual project showcases
@@ -22,6 +22,7 @@ This is a Jekyll-based academic portfolio website built with the al-folio theme.
 ## Development Commands
 
 ### Local Development
+
 ```bash
 # Install dependencies
 bundle install
@@ -34,6 +35,7 @@ bundle exec jekyll build
 ```
 
 ### Docker Development
+
 ```bash
 # Run with Docker Compose
 docker-compose up
@@ -43,6 +45,7 @@ docker-compose up
 ```
 
 ### Code Formatting
+
 ```bash
 # Format Liquid templates and HTML
 npx prettier --write "**/*.{html,liquid}" --plugin=@shopify/prettier-plugin-liquid
@@ -67,6 +70,7 @@ npx prettier --write "**/*.{html,liquid}" --plugin=@shopify/prettier-plugin-liqu
 ## Theme Customization
 
 The site uses the al-folio academic theme with customizations:
+
 - Custom SCSS variables and overrides in `_sass/`
 - Academic-focused layouts in `_layouts/`
 - Specialized includes for CV sections, publications, projects

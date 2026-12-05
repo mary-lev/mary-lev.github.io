@@ -29,16 +29,19 @@ LeggoManzoni is a comprehensive digital edition project centered on Alessandro M
 Our approach demonstrates how TEI encoding can:
 
 ### Unify Multiple Texts
+
 - **Parallel structure**: Consistent encoding across different language versions
 - **Alignment markers**: Linking corresponding passages between texts
 - **Hierarchical organization**: Maintaining textual relationships at multiple levels
 
 ### Support Multilingual Features
+
 - **Language identification**: Proper markup for different languages and dialects
 - **Translation relationships**: Explicit connections between source and target texts
 - **Cultural annotations**: Context-sensitive explanatory materials
 
 ### Enable Computational Analysis
+
 - **Structured data**: Machine-readable format for text mining and analysis
 - **Standardized markup**: Interoperability with digital humanities tools
 - **Extensible framework**: Capacity for future enhancements and additions
@@ -46,6 +49,7 @@ Our approach demonstrates how TEI encoding can:
 ## Technical Innovations
 
 The project showcases several advances in TEI practice:
+
 - **Modular design**: Reusable components for different texts and languages
 - **Validation frameworks**: Quality assurance for complex multilingual markup
 - **Publishing workflows**: From TEI source to multiple output formats
@@ -53,6 +57,7 @@ The project showcases several advances in TEI practice:
 ## Broader Implications
 
 This work contributes to:
+
 - **Digital edition methodology**: Best practices for multilingual projects
 - **TEI development**: Extending standards for complex use cases
 - **Cultural heritage**: Preserving and presenting literary works digitally

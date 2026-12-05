@@ -18,7 +18,7 @@ This study analyzes the cultural landscape of Saint Petersburg through the lens 
 The research is based on data extracted from SPbLitGuide newsletters, which documented literary events in Saint Petersburg from 1999 to 2019. Using network analysis techniques, I mapped the relationships between:
 
 - Literary venues and institutions
-- Authors and their collaborative networks  
+- Authors and their collaborative networks
 - Cultural events and their participants
 - Temporal patterns in literary community formation
 

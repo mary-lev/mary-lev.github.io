@@ -7,21 +7,23 @@ description: University of Bologna team leads innovative digital humanities work
 tags: digital-humanities TEI-encoding multilingual-editions LeggoManzoni China international-collaboration
 ---
 
-On March 20, 2025, the University of Bologna team led an innovative workshop at Peking University, introducing Chinese students to digital humanities methodologies through Alessandro Manzoni's *I Promessi Sposi*. This international collaboration showcased how digital tools can bridge linguistic and cultural boundaries in literary studies.
+On March 20, 2025, the University of Bologna team led an innovative workshop at Peking University, introducing Chinese students to digital humanities methodologies through Alessandro Manzoni's _I Promessi Sposi_. This international collaboration showcased how digital tools can bridge linguistic and cultural boundaries in literary studies.
 
 ## Workshop Structure
 
 The session featured two complementary presentations that provided both literary-historical context and technical methodology:
 
 ### Literary Evolution Presentation
-**Prof. Paola Italia** discussed the fascinating evolution of Manzoni's masterpiece from its original version *Fermo e Lucia* to the final *I Promessi Sposi*, providing students with crucial literary-historical background for understanding the text's development and significance.
 
-### Digital Methodology Presentation  
+**Prof. Paola Italia** discussed the fascinating evolution of Manzoni's masterpiece from its original version _Fermo e Lucia_ to the final _I Promessi Sposi_, providing students with crucial literary-historical background for understanding the text's development and significance.
+
+### Digital Methodology Presentation
+
 **Mariia Levchenko** presented the technical aspects of multilingual digital editions, focusing on the LeggoManzoni platform's innovative pipeline for integrating multiple translations across different languages and historical periods.
 
 ## Hands-On Learning Experience
 
-The workshop's highlight was the practical XML/TEI markup session, where Chinese students learned to encode Zhang Shihua's 1998 Chinese translation of *I Promessi Sposi*. This hands-on approach demonstrated:
+The workshop's highlight was the practical XML/TEI markup session, where Chinese students learned to encode Zhang Shihua's 1998 Chinese translation of _I Promessi Sposi_. This hands-on approach demonstrated:
 
 - **TEI encoding principles** applied to Chinese literary translation
 - **Segment-level alignment technology** enabling precise correlation between Italian source text and Chinese translation

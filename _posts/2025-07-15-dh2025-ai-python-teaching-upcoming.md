@@ -18,16 +18,19 @@ This presentation explored how artificial intelligence can enhance the teaching 
 ## Key Topics to Address
 
 ### AI-Supported Learning Framework
+
 - **Scaffolded approach**: Progressive skill-building with AI assistance
 - **Adaptive feedback**: Personalized guidance based on student progress
 - **Error analysis**: AI-powered identification and explanation of common programming mistakes
 
 ### Digital Humanities Context
+
 - **Domain-specific examples**: Programming exercises using humanities data and problems
 - **Cultural computing applications**: Projects that connect coding skills to humanities research
 - **Interdisciplinary integration**: Bridging technical skills and humanities scholarship
 
 ### Pedagogical Innovation
+
 - **Student-centered design**: Methods that accommodate diverse learning backgrounds
 - **Interactive learning environments**: Tools that provide immediate feedback and support
 - **Assessment strategies**: Evaluating both technical skills and humanities applications
@@ -35,6 +38,7 @@ This presentation explored how artificial intelligence can enhance the teaching 
 ## Research Questions
 
 The presentation addressed:
+
 - How can AI tools effectively support novice programmers in humanities contexts?
 - What scaffolding strategies work best for teaching Python to humanities students?
 - How do we balance technical skill development with humanities research goals?
@@ -43,11 +47,13 @@ The presentation addressed:
 ## Expected Contributions
 
 ### Methodological
+
 - Novel approaches to programming pedagogy in humanities contexts
 - Integration strategies for AI tools in digital humanities education
 - Assessment frameworks for technical skills in humanities programs
 
 ### Practical
+
 - Concrete tools and techniques for DH educators
 - Replicable course design models
 - Open educational resources for Python in DH
@@ -55,6 +61,7 @@ The presentation addressed:
 ## Broader Implications
 
 This work contributes to:
+
 - **Digital humanities pedagogy**: Advancing teaching methods in the field
 - **Programming education**: Adapting CS education for humanities contexts
 - **AI in education**: Exploring beneficial applications of AI in learning
@@ -67,6 +74,7 @@ The ADHO Digital Humanities Conference is the premier venue for discussing innov
 ## Future Directions
 
 The presentation outlined:
+
 - Plans for empirical evaluation of the proposed methods
 - Collaboration opportunities with other DH educators
 - Development of open-source educational tools

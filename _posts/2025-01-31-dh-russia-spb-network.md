@@ -25,6 +25,7 @@ The research employed social network analysis techniques to:
 ## Key Findings
 
 The analysis revealed:
+
 - Central venues that served as hubs for literary activity
 - Distinct literary communities and their interconnections
 - Temporal patterns in network formation and dissolution
@@ -33,6 +34,7 @@ The analysis revealed:
 ## Methodological Contributions
 
 This work demonstrates how digital humanities approaches can:
+
 - Transform archival materials into structured data for analysis
 - Apply network science methods to literary history
 - Provide quantitative insights into cultural phenomena

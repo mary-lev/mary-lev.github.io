@@ -17,11 +17,13 @@ status: Public software
 ## 🎯 Two Conversion Modes
 
 ### 📄 Page-Level Converter (alto2tei.py)
+
 - **Individual file processing**: Converts ALTO files to corresponding TEI files
 - **Structure preservation**: Maintains original document layout and line breaks
 - **Small collections**: Ideal for analyzing individual pages or focused document sets
 
 ### 📚 Book-Level Converter (alto2teibook.py)
+
 - **Complete book conversion**: Uses METS.xml for proper page ordering
 - **Advanced text processing**: Cross-page paragraph merging with hyphenation handling
 - **Unified output**: Generates single TEI document with optional facsimile zones
@@ -30,6 +32,7 @@ status: Public software
 ## 🏗️ Core Architecture Principles
 
 ### 1. Segmonto Ontology Compliance
+
 The converter implements the **Segmonto ontology** - a controlled vocabulary for semantic annotation of historical document layouts:
 
 - **Zone Classification**: Standardized zone types (`MainZone`, `MarginZone:note`, `GraphicZone`)
@@ -37,6 +40,7 @@ The converter implements the **Segmonto ontology** - a controlled vocabulary for
 - **Semantic Consistency**: Maintains relationships between document regions across manuscripts
 
 ### 2. YAML-Driven Configuration
+
 All transformation rules are externalized in YAML files, enabling:
 
 - **Maintainability**: Updates without code changes
@@ -45,6 +49,7 @@ All transformation rules are externalized in YAML files, enabling:
 - **Extensibility**: Simple addition of new zone and line types
 
 ### 3. TEI Best Practices
+
 Generates standards-compliant TEI XML with:
 
 - **Semantic Markup**: Meaningful element names reflecting content structure
@@ -62,26 +67,26 @@ eScriptorium  Segmonto   YAML Rules   Line Types   TEI XML
 
 ## 📊 Zone Classification System
 
-| Zone Type | Segmonto Category | Processing | TEI Output |
-|-----------|------------------|------------|------------|
-| `MainZone` | Primary text content | Process all lines | `<p>`, `<lg>`, `<head>` |
-| `MarginTextZone:note` | Footnote annotations | Extract as footnotes | `<note type="footnote">` |
-| `MarginTextZone:outer` | Outer margin content | Process lines | `<p>` or specialized elements |
-| `NumberingZone` | Page numbering | Extract page numbers | `<pb n="..." facs="...">` |
-| `RunningTitleZone` | Running headers/titles | Process lines | `<p>` with context |
-| `QuireMarksZone` | Quire markings | Process lines | `<p>` with context |
+| Zone Type              | Segmonto Category      | Processing           | TEI Output                    |
+| ---------------------- | ---------------------- | -------------------- | ----------------------------- |
+| `MainZone`             | Primary text content   | Process all lines    | `<p>`, `<lg>`, `<head>`       |
+| `MarginTextZone:note`  | Footnote annotations   | Extract as footnotes | `<note type="footnote">`      |
+| `MarginTextZone:outer` | Outer margin content   | Process lines        | `<p>` or specialized elements |
+| `NumberingZone`        | Page numbering         | Extract page numbers | `<pb n="..." facs="...">`     |
+| `RunningTitleZone`     | Running headers/titles | Process lines        | `<p>` with context            |
+| `QuireMarksZone`       | Quire markings         | Process lines        | `<p>` with context            |
 
 ## 🔤 Line Type Processing
 
-| Line Type | Purpose | TEI Element | Container |
-|-----------|---------|-------------|-----------|
-| `HeadingLine` | Section headings | `<head>` | Standalone |
-| `CustomLine:paragraph_start` | Begin paragraph | `<p>` | Auto-closed |
-| `CustomLine:verse` | Poetry lines | `<l>` | `<lg type="verse">` |
-| `CustomLine:speaker` | Speaker names | `<speaker>` | Standalone |
-| `CustomLine:catchword` | Page catchwords | `<fw type="catchword">` | Standalone |
-| `CustomLine:signature` | Technical marks | `<fw type="signature">` | Standalone |
-| `DefaultLine` | Regular text | Add to `<p>` | Current paragraph |
+| Line Type                    | Purpose          | TEI Element             | Container           |
+| ---------------------------- | ---------------- | ----------------------- | ------------------- |
+| `HeadingLine`                | Section headings | `<head>`                | Standalone          |
+| `CustomLine:paragraph_start` | Begin paragraph  | `<p>`                   | Auto-closed         |
+| `CustomLine:verse`           | Poetry lines     | `<l>`                   | `<lg type="verse">` |
+| `CustomLine:speaker`         | Speaker names    | `<speaker>`             | Standalone          |
+| `CustomLine:catchword`       | Page catchwords  | `<fw type="catchword">` | Standalone          |
+| `CustomLine:signature`       | Technical marks  | `<fw type="signature">` | Standalone          |
+| `DefaultLine`                | Regular text     | Add to `<p>`            | Current paragraph   |
 
 ## ⚙️ Configuration Example
 
@@ -91,8 +96,8 @@ block_types:
     description: "Main text content blocks"
     process_lines: true
     skip_content: false
-  
-  "MarginTextZone:note":  # Segmonto hierarchical naming
+
+  "MarginTextZone:note": # Segmonto hierarchical naming
     description: "Footnote blocks"
     process_lines: false
     extract_footnote: true
@@ -107,7 +112,7 @@ line_types:
     tei_element: "p"
     closes:
       - "poetry"
-  
+
   "CustomLine:verse":
     description: "Poetry lines"
     tei_element: "l"
@@ -119,6 +124,7 @@ line_types:
 ## 🚀 Usage Examples
 
 ### Page-Level Conversion
+
 ```bash
 # Convert all ALTO files in 'alto' folder to 'tei' folder
 python alto2tei.py
@@ -131,6 +137,7 @@ python alto2tei.py --config custom_mapping.yaml
 ```
 
 ### Book-Level Conversion
+
 ```bash
 # Convert entire book using METS.xml for page ordering
 python alto2teibook.py alto_book/
@@ -147,6 +154,7 @@ python alto2teibook.py alto_book/ --merge-lines True --facsimile False
 Based on processing historical manuscript collections:
 
 ### Block Types (6 actively used):
+
 - **MainZone**: 100 files (102 instances) - Primary content
 - **NumberingZone**: 89 files (91 instances) - Page numbers
 - **GraphicZone**: 32 files (35 instances) - Graphics/decorations
@@ -155,6 +163,7 @@ Based on processing historical manuscript collections:
 - **MarginTextZone:note**: 4 files (4 instances) - Footnotes
 
 ### Line Types (6 actively used):
+
 - **DefaultLine**: 100 files (2,775 instances) - Regular text
 - **CustomLine:catchword**: 75 files (75 instances) - Page catchwords
 - **CustomLine:verse**: 2 files (50 instances) - Poetry lines

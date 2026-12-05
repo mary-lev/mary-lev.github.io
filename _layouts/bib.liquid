@@ -42,9 +42,13 @@
   <div id="{{entry.key}}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
     <!-- Title -->
     {% assign schema_type = 'CreativeWork' %}
-    {% if entry.type == 'dataset' %}{% assign schema_type = 'Dataset' %}
-    {% elsif entry.type == 'article' or entry.type == 'inproceedings' %}{% assign schema_type = 'ScholarlyArticle' %}
-    {% elsif entry.type == 'book' %}{% assign schema_type = 'Book' %}{% endif %}
+    {% if entry.type == 'dataset' -%}
+      {%- assign schema_type = 'Dataset' %}
+    {% elsif entry.type == 'article' or entry.type == 'inproceedings' -%}
+      {%- assign schema_type = 'ScholarlyArticle' %}
+    {% elsif entry.type == 'book' -%}
+      {%- assign schema_type = 'Book' -%}
+    {%- endif %}
     <div class="title" itemscope itemtype="https://schema.org/{{ schema_type }}">
       <span itemprop="name">{{ entry.title }}</span>
       {% for author in entry.author_array %}
@@ -226,7 +230,7 @@
       {% endif %}
     </div>
     {% if site.enable_publication_badges %}
-      {% assign entry_has_altmetric_badge = entry.altmetric or entry.doi or  entry.eprint or entry.pmid or entry.isbn %}
+      {% assign entry_has_altmetric_badge = entry.altmetric or entry.doi or entry.eprint or entry.pmid or entry.isbn %}
       {% assign entry_has_dimensions_badge = entry.dimensions or entry.doi or entry.pmid %}
       {% if entry_has_altmetric_badge or entry_has_dimensions_badge %}
         <div class="badges">
@@ -282,7 +286,7 @@
       <div class="bibtex hidden">
         {% highlight bibtex %}
         {{- entry.bibtex | hideCustomBibtex -}}
-        {% endhighlight %}
+      {% endhighlight %}
       </div>
     {% endif %}
 

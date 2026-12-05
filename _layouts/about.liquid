@@ -43,10 +43,19 @@ layout: default
 
     <h2>Selected research</h2>
     {% assign projects = site.projects | where: 'featured_research', true | sort: 'importance' %}
-    <dl>{% for project in projects %}
-      <dt><a href="{{ project.url | relative_url }}">{{ project.title }}</a></dt>
-      <dd>{{ project.description }} {% if project.slug == 'propp' %}<a href="{{ project.live_url }}">Open the visualization</a>{% endif %}</dd>
-    {% endfor %}</dl>
+    <dl>
+      {% for project in projects %}
+        <dt>
+          <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+        </dt>
+        <dd>
+          {{ project.description }}
+          {% if project.slug == 'propp' -%}
+            <a href="{{ project.live_url }}">Open the visualization</a>
+          {%- endif %}
+        </dd>
+      {% endfor %}
+    </dl>
 
     <h2><a href="{{ '/blog/' | relative_url }}" style="color: inherit">Selected writing</a></h2>
     {% assign writing = site.posts | where: 'selected_writing', true %}
@@ -56,7 +65,9 @@ layout: default
           {% for post in writing limit: 3 %}
             <tr>
               <th scope="row" style="width: 20%">{{ post.date | date: '%b %d, %Y' }}</th>
-              <td><a class="news-title" href="{{ post.url | relative_url }}">{{ post.title }}</a></td>
+              <td>
+                <a class="news-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+              </td>
             </tr>
           {% endfor %}
         </table>

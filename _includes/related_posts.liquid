@@ -2,7 +2,9 @@
   <h2>Related writing</h2>
   <ul>
     {% for post in site.related_posts limit: site.related_blog_posts.max_related %}
-      <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </li>
     {% endfor %}
   </ul>
 {% endif %}
