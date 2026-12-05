@@ -6,3 +6,7 @@ slug: intertextuality
 importance: 3
 description: Following motifs and quotations across poems.
 ---
+
+Scholarly commentaries document intertextual relations, but never exhaust them. _Attested, Not Exhaustive: Constructing and Evaluating Benchmarks for Literary Intertextuality Detection_ (CHR 2027) treats commentary-derived gold as a versioned pool of scholarly attestations: evaluation measures recovery of documented relations, while new candidates require separate philological assessment. The cases are Russian poetry (286 attested relations, 158 evaluable against 45,452 poems), biblical references in Dostoevsky’s _Crime and Punishment_ and Dante–Duecento citations.
+
+{% include figure.liquid path="assets/img/intertextuality.png" alt="Grid showing which attested relations each retrieval method finds, grouped into verbatim, close and loose relations" class="img-fluid rounded" caption="Which relations each probe retrieves: the 100 relations with a span on both sides, grouped by closeness band. A cell is filled when the probe ranks the attested referent among its first ten candidates; the bottom row is the rank fusion." %}
