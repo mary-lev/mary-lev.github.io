@@ -2,7 +2,6 @@
 layout: default
 permalink: /blog/
 title: Writing
-description: Research notes, methods and conference reports.
 nav: true
 nav_order: 3
 pagination:

@@ -7,6 +7,7 @@ importance: 6
 category: work
 github: https://github.com/mary-lev/eu-export-sanctions
 sitemap: false
+hidden: true
 ---
 
 **EU Export Sanctions Analysis** is a comprehensive data analysis platform examining export-import discrepancies under EU sanctions against Russia. This Streamlit-based application provides interactive tools for detecting anomalous trade patterns and potential sanctions circumvention through intermediary countries.

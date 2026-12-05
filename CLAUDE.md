@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a Jekyll-based academic portfolio website built with the al-folio theme. It presents the research of Mariia Levchenko, a literary scholar and software engineer and doctoral researcher at the University of Bologna, organized around four research areas (`_research_areas/`), with projects, publications, writing and a CV. The site is hosted on GitHub Pages and includes features like academic CV, project galleries, blog posts, and bibliography management.
+This is a Jekyll-based academic portfolio website built with the al-folio theme. It presents the research of Mariia Levchenko, a literary scholar and software engineer and doctoral researcher at the University of Bologna, with projects, publications, writing and a CV. Page subtitles and agent-written research questions were removed on purpose: do not add descriptive taglines or text in the author's voice without asking. The site is hosted on GitHub Pages and includes features like academic CV, project galleries, blog posts, and bibliography management.
 
 ## Architecture
 
