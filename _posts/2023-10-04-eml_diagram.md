@@ -1,9 +1,11 @@
 ---
 layout: post
+research: spblitguide
+selected_writing: true
 title: Data Processing for SPbLitGuide project
 date: 2023-10-04 17:39:00
-tags: SPbLitGuide, NLP, NER, network
-description: data pipeline giagram
+tags: SPbLitGuide NLP NER network
+description: From literary event listings to a dataset of people, dates and venues.
 mermaid:
   enabled: true
   zoomable: true

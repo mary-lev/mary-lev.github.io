@@ -1,5 +1,6 @@
 ---
 layout: post
+research: leggomanzoni
 title: "Automatic Translation Alignment Pipeline for Multilingual Digital Editions of Literary Works"
 date: 2024-12-04 09:00:00 +0000
 categories: conferences computational-humanities

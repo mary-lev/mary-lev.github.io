@@ -1,10 +1,12 @@
 ---
 layout: post
+lang: ru
+excerpt: Эксперименты с прямой речью в романе Достоевского.
 title: Talks and Sounds in "Crime and Punishment"
 date: 2019-10-19 17:39:00
-tags: ipynb, NLP, charts, Dostoevsky
+tags: ipynb NLP charts Dostoevsky
 featured: true
-description: text analysys and visualisation with Python
+description: Exploring speech and sound in Dostoevsky’s novel with Python.
 ---
 
 {::nomarkdown}

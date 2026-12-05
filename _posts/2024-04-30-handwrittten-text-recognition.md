@@ -1,17 +1,19 @@
 ---
 layout: post
-title: Handwritten text recongition slides
+research: historical-ocr
+selected_writing: true
+title: Recognizing handwriting in manuscripts
 date: 2024-04-30 09:56:00-0400
-description: HTR presentation
-tags: HTR, ATR, transformers, YOLO, TrOCR, manuscripts
-categories: ML, talks
+description: An introduction to handwritten text recognition, with slides and two worked examples.
+tags: HTR ATR transformers YOLO TrOCR manuscripts
+categories: ML talks
 related_posts: true
-thumbnail: https://raw.githubusercontent.com/mary-lev/mary-lev.github.io/master/assets/img/HTR.jpg
+thumbnail: /assets/img/HTR.jpg
 toc:
   sidebar: left
 ---
 
-![Handwritten Text Recognition](https://raw.githubusercontent.com/mary-lev/mary-lev.github.io/master/assets/img/HTR.jpg)
+![Handwritten Text Recognition]({{ '/assets/img/HTR.jpg' | relative_url }})
 
 I recently presented at the University of Bologna's seminar on "Machine Learning for Art and Humanities." My presentation focused on handwritten text recognition (HTR), going over the HTR pipeline and looking at what's currently being done in this area.
 
