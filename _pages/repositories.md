@@ -25,5 +25,6 @@ nav_order: 4
 ## Software
 
 {% for repo in site.data.repositories.github_repos %}
+
 - [{{ repo }}](https://github.com/{{ repo }})
-{% endfor %}
+  {% endfor %}
