@@ -1,6 +1,7 @@
 ---
 layout: research
 title: SPbLitGuide
+redirect_from: /projects/2_project/
 description: Literary events, venues and communities in St Petersburg, 1999–2019.
 img: assets/img/15.jpg
 importance: 2

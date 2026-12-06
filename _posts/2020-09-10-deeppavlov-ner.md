@@ -2,6 +2,7 @@
 layout: post
 research: ner
 title: "NER with Deeppavlov models"
+redirect_from: /blog/2020/deeppvalov-ner/
 date: 2020-09-10 08:15:37 +0200
 categories: experiments
 tags: NER Russian

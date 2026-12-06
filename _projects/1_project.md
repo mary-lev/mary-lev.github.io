@@ -1,6 +1,7 @@
 ---
 layout: research
 title: Leggo Manzoni
+redirect_from: /projects/1_project/
 description: Reading the Quarantana through forty commentaries and its translations.
 img: assets/img/13.jpg
 importance: 1

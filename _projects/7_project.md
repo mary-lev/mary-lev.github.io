@@ -1,6 +1,7 @@
 ---
 layout: research
 title: DiScEPT translation alignment
+redirect_from: /projects/7_project/
 description: Aligning multilingual texts for digital scholarly editions.
 img: assets/img/discept.png
 importance: 7

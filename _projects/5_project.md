@@ -1,6 +1,7 @@
 ---
 layout: research
 title: NER Models Evaluation
+redirect_from: /projects/5_project/
 description: Russian Cultural Texts Analysis with Traditional and LLM-based Approaches
 img: assets/img/ner_performance_heatmap.png
 importance: 5

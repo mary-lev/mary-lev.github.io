@@ -3,6 +3,7 @@ layout: post
 research: historical-ocr
 selected_writing: true
 title: Recognizing handwriting in manuscripts
+redirect_from: /blog/2024/handwrittten-text-recognition/
 date: 2024-04-30 09:56:00-0400
 description: An introduction to handwritten text recognition, with slides and two worked examples.
 tags: HTR ATR transformers YOLO TrOCR manuscripts

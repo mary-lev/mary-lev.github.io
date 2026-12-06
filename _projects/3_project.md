@@ -1,6 +1,7 @@
 ---
 layout: research
 title: ALTO-to-TEI Converter
+redirect_from: /projects/3_project/
 description: Document Processing Toolkit for eScriptorium Output
 img: assets/img/alto_to_tei.png
 importance: 3
