@@ -1,0 +1,44 @@
+name: Add a talk
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  add-talk:
+    # Only issues opened by the site owner with the "Add a talk" form.
+    if: startsWith(github.event.issue.title, '[Talk]') && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the talk to the CV
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python3 .github/scripts/add_talk.py > "$RUNNER_TEMP/entry.json" 2> "$RUNNER_TEMP/error.txt" || { cat "$RUNNER_TEMP/error.txt"; exit 1; }
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          TITLE: ${{ github.event.issue.title }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "talk-$NUMBER"
+          git commit -am "Add talk to CV (#$NUMBER)"
+          git push origin "talk-$NUMBER"
+          url=$(gh pr create --base master --head "talk-$NUMBER" --title "${TITLE#\[Talk\] }" \
+            --body "Adds this talk to the CV presentations. Closes #$NUMBER.")
+          gh issue comment "$NUMBER" --body "Pull request: $url"
+      - name: Report a problem
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          msg=$(cat "$RUNNER_TEMP/error.txt" 2>/dev/null || echo "See the workflow run.")
+          gh issue comment "$NUMBER" --body "Could not add the talk: $msg"

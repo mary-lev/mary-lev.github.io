@@ -62,10 +62,16 @@ npx prettier --write "**/*.{html,liquid}" --plugin=@shopify/prettier-plugin-liqu
 ## Content Types
 
 - **Blog posts**: Markdown files in `_posts/` (the "Writing" section); the tag links shown on the Writing page are set by `display_tags` in `_config.yml`
-- **Projects**: Individual project pages with images and descriptions
+- **Projects**: Individual project pages with images and descriptions. `featured_research: true` puts a project on the homepage; its link there uses `featured_label` (or `live_label`) with `live_url`. `llms_summary` is the project's line in `/llms.txt`
+- **llms.txt**: rendered by Jekyll. Projects come from `_projects/` (not hidden, sorted by `importance`) and GitHub repositories from `_data/repositories.yml`; the profile, publications, datasets and Zenodo software are written by hand
 - **Publications**: Managed via BibTeX files in `_bibliography/`
 - **CV data**: JSON Resume format in `assets/json/resume.json` (sections listed under `jsonresume:` in `_config.yml`). Never add a phone number or private address.
 - **Jupyter notebooks**: Integrated display of `.ipynb` files for data science projects
+
+## Automation
+
+- **Monthly site update** (`.github/workflows/site-update.yml`, 1st of each month, or run by hand): `.github/scripts/site_update.py` checks ORCID, OpenAlex and Zenodo (DataCite as fallback) for DOIs missing from the site, fetches their BibTeX, adds GitHub repositories with the `portfolio` topic to `_data/repositories.yml`, and opens or updates a draft pull request from the `site-update` branch. It also reports broken links (404, 410, missing domains), past posts in the future tense, and a homepage without the newest year's publications. DOIs listed in `.github/site-update-ignore.txt` are never suggested.
+- **Add a talk** (`.github/ISSUE_TEMPLATE/add-talk.yml` and `.github/workflows/add-talk.yml`): an issue opened by the site owner with this form adds the talk to `presentations` in `assets/json/resume.json` and opens a pull request that closes the issue.
 
 ## Theme Customization
 

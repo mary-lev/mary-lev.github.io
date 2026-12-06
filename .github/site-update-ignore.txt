@@ -1,0 +1,2 @@
+# DOIs the monthly site update should never suggest (one per line).
+10.5281/zenodo.21391207  # wearable resting heart rate dataset

@@ -8,6 +8,7 @@ importance: 7
 category: work
 github: https://github.com/mary-lev/bertalign-api
 slug: discept
+llms_summary: "BertAlign service that proposes passage alignments between a text and its translation, from plain text or TEI XML, stored as stand-off annotations."
 ---
 
 DiScEPT develops tools for multilingual scholarly editions at the Istituto Italiano di Studi Germanici. Its BertAlign service proposes correspondences between passages in a source text and a translation.

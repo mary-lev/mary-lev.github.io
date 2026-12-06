@@ -12,6 +12,7 @@ data_title: "Stylometry or Embeddings? Authorship Attribution for Russian and It
 data_license: https://creativecommons.org/licenses/by/4.0/
 papers:
   - levchenko2026stylometry
+llms_summary: "stylometry compared with embeddings for 29 Russian and 52 Italian poets; for the Russian poems, character sequences and word pairs explain most of the authorship signal, while the Italian embeddings retain more."
 ---
 
 The study compares poems by 29 Russian and 52 Italian poets. It measures how much information about authorship remains in an embedding after accounting for features such as recurring character sequences and pairs of words.

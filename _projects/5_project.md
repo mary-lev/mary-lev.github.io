@@ -13,6 +13,7 @@ redirect_from:
   - /blog/2020/deeppvalov-ner/
 papers:
   - levchenko2025ner
+llms_summary: "traditional named entity recognition models compared with LLM-based methods on Russian cultural news texts; GPT-4o prompted for JSON output reached the highest F1 score for person names (0.93)."
 ---
 
 Extracting person names from Russian cultural announcements is a practical problem in building the SPbLitGuide dataset (15,012 newsletters from 1999–2019). This project compares traditional NER models—spaCy, DeepPavlov BERT and RoBERTa Large—with language models (GPT-3.5-turbo, GPT-4, GPT-4o, GPT-4.1 and Mistral) on 1,000 manually annotated records prepared in Doccano.
