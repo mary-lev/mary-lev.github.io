@@ -1,0 +1,70 @@
+# Mariia Levchenko
+
+> Literary scholar and software engineer working on Russian and Italian literature. Doctoral researcher in Cultural Heritage in the Digital Ecosystem (41st cycle) at the University of Bologna, affiliated with the Department of Classical Philology and Italian Studies (FICLIT).
+
+Publishes as Mariia Levchenko, Maria Levchenko, Maria A. Levchenko and Мария Левченко (М. А. Левченко).
+
+- Website: https://mary-lev.github.io/
+- ORCID: https://orcid.org/0009-0008-2649-0729
+- Google Scholar: https://scholar.google.com/citations?user=sqi4RqMAAAAJ
+- Semantic Scholar: https://www.semanticscholar.org/author/2326296550
+- University of Bologna: https://www.unibo.it/sitoweb/mariia.levchenko/en
+- GitHub: https://github.com/mary-lev
+
+## Research areas
+
+- Textual criticism and digital scholarly editions (TEI XML)
+- Literary history and literary communities
+- Intertextuality
+- Stylometry and authorship attribution
+- Translation alignment
+- Historical OCR and transcription with language models
+- Artificial intelligence in literary scholarship
+
+## Projects
+
+- [Leggo Manzoni](https://mary-lev.github.io/projects/leggomanzoni/): digital edition of Manzoni's _I Promessi Sposi_ (Quarantana) with forty commentaries and its translations; every word has an XML identifier, so each note points to the exact words it discusses.
+- [SPbLitGuide](https://mary-lev.github.io/projects/spblitguide/): literary events in St Petersburg, 1999–2019; 15,012 events and 862 venues, with a network of participants that shows clusters around venues and the people who connected different literary circles.
+- [Historical OCR Analysis](https://mary-lev.github.io/projects/historical-ocr/): how faithfully language models transcribe eighteenth-century Russian books; models both lose historical letters and insert archaic ones, so the character error rate alone tells only part of the story.
+- [Authorship attribution in Russian and Italian poetry](https://mary-lev.github.io/projects/stylometry/): stylometry compared with embeddings for 29 Russian and 52 Italian poets; for the Russian poems, character sequences and word pairs explain most of the authorship signal, while the Italian embeddings retain more.
+- [Intertextuality in Russian poetry](https://mary-lev.github.io/projects/intertextuality/): benchmarks for intertextuality detection built from scholarly commentaries (286 attested relations in Russian poetry, 158 evaluable against 45,452 poems), treated as attested rather than exhaustive.
+- [Propp's Morphology of the Folktale](https://mary-lev.github.io/projects/propp/): bilingual interactive guide to Propp's 31 functions and seven spheres of action, following his analysis of _The Swan-Geese_.
+- [DiScEPT translation alignment](https://mary-lev.github.io/projects/discept/): BertAlign service that proposes passage alignments between a text and its translation, from plain text or TEI XML, stored as stand-off annotations.
+- [NER Models Evaluation](https://mary-lev.github.io/projects/ner/): traditional named entity recognition models compared with LLM-based methods on Russian cultural news texts.
+- [ALTO-to-TEI Converter](https://mary-lev.github.io/projects/alto-to-tei/): converts eScriptorium ALTO XML to TEI, with Segmonto document structure.
+
+## Selected publications
+
+- Levchenko, M. (2026). Stylometry or Embeddings? Authorship Attribution for Russian and Italian Poetry. _Journal of Computational Literary Studies_. https://doi.org/10.48694/jcls.4754
+- Levchenko, M., Nava, B., Russo, E. (2026). LeggoManzoni: a TEI Model for an Automated Alignment of Comments and Translations of The Betrothed. _Umanistica Digitale_. https://doi.org/10.60923/issn.2532-8816/25625
+- Zhang, S., Levchenko, M., et al. (2026). Repurposing and Adapting Language Resources for a Historical Italian Large Language Model Benchmark. _Journal of Open Humanities Data_. https://doi.org/10.5334/johd.538
+- Levchenko, M. (2026). How Surprising Is Historical Italian to Language Models? Tokenization Tax, Comprehension Tax, and a Simple Mitigation. IRCDL 2026, CEUR-WS. https://ceur-ws.org/Vol-4240/paper45.pdf
+- Левченко, М. (2026). «А внутре у ней не(йр)онка»: статические векторные модели в анализе поэтических текстов. _Новое литературное обозрение_ 198. https://doi.org/10.53953/08696365_2026_198_2_174
+- Levchenko, M. (2025). Computational Analysis of Literary Communities: Event-Based Social Network Study of St. Petersburg 1999–2019. _Journal of Computational Literary Studies_. https://doi.org/10.48694/jcls.4217
+- Levchenko, M. (2025). Building Historical Corpora with Multimodal LLMs: Epistemic Gaps and Misreadings in 18th-Century Russian Books. _Computational Humanities Research 2025_. https://doi.org/10.63744/SKoZVUHQbtE7
+- Levchenko, M. A. (2025). Evaluating LLMs for Historical Document OCR: A Methodological Framework for Digital Humanities. NLP4DH 2025. https://doi.org/10.26615/978-954-452-106-6-007
+- Levchenko, M. (2025). Evaluating Named Entity Recognition Models for Russian Cultural News Texts: From BERT to LLM. arXiv:2506.02589. https://arxiv.org/abs/2506.02589
+- Levchenko, M. (2024). Automatic Translation Alignment Pipeline for Multilingual Digital Editions of Literary Works. CHR 2024, CEUR-WS Vol-3834. https://ceur-ws.org/Vol-3834/paper128.pdf
+
+Full list: https://mary-lev.github.io/publications/
+
+## Datasets
+
+- [Literary Events in Saint Petersburg (1999–2019) from SPbLitGuide Newsletters](https://doi.org/10.5281/zenodo.13753154): Zenodo, 2024 version (first version 2023: https://doi.org/10.5281/zenodo.10086515)
+- [Stylometry or Embeddings? Authorship Attribution for Russian and Italian Poetry](https://doi.org/10.5281/zenodo.18260458): Zenodo, 2026, data and code for the JCLS article
+
+## Software
+
+- [LeggoManzoni](https://github.com/LeggoManzoni/leggomanzoni)
+- [spblitguide](https://github.com/mary-lev/spblitguide)
+- [historical-ocr-analysis](https://github.com/mary-lev/historical-ocr-analysis)
+- [stylometry_or_embeddings](https://github.com/mary-lev/stylometry_or_embeddings)
+- [bertalign-api](https://github.com/mary-lev/bertalign-api)
+- [alto2tei](https://github.com/mary-lev/alto2tei)
+- [NER](https://github.com/mary-lev/NER)
+- [propp-morphology.github.io](https://github.com/propp-morphology/propp-morphology.github.io)
+
+## Optional
+
+- [CV](https://mary-lev.github.io/cv/)
+- [Writing: conference talks and research notes](https://mary-lev.github.io/blog/)
