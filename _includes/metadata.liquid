@@ -62,7 +62,24 @@
           "@id": {{ person_id | jsonify }},
           "name": {{ name | jsonify }},
           "alternateName": ["Maria Levchenko", "Мария Левченко"],
-          "sameAs": [{{ site.work_url | jsonify }}, "https://orcid.org/{{ site.orcid_id }}", "https://github.com/{{ site.github_username }}"]
+          "url": {{ '/' | absolute_url | jsonify }},
+          "image": {{ 'assets/img/me.png' | absolute_url | jsonify }},
+          "jobTitle": "Doctoral Researcher",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Department of Classical Philology and Italian Studies (FICLIT)",
+            "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Bologna", "url": "https://www.unibo.it/"}
+          },
+          "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Bologna", "url": "https://www.unibo.it/"},
+          "knowsAbout": ["Digital Humanities", "Russian Literature", "Italian Literature", "TEI XML", "Historical OCR", "Stylometry", "Translation Alignment", "Computational Literary Studies"],
+          "sameAs": [
+            {{ site.work_url | jsonify }},
+            "https://orcid.org/{{ site.orcid_id }}",
+            "https://scholar.google.com/citations?user={{ site.scholar_userid }}",
+            "https://github.com/{{ site.github_username }}",
+            "https://www.linkedin.com/in/{{ site.linkedin_username }}",
+            "https://www.kaggle.com/{{ site.kaggle_id }}"
+          ]
         }
       {% else %}
         {% if page.github %}
