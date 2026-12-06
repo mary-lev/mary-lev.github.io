@@ -248,10 +248,6 @@ defaults:
       path: "english_cv.pdf"
     values:
       sitemap: false
-  - scope:
-      path: "google867a3c729354668c.html"
-    values:
-      sitemap: false
 
 sass:
   style: compressed
