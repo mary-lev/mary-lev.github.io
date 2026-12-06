@@ -22,7 +22,7 @@
 {% assign label = page.title | default: page.date | default: name %}
 {% if page.layout == 'archive-year' %}{% assign label = page.date | date: '%Y' %}{% endif %}
 {% capture title %}{% if page.url != '/' %}{{ label }} | {% endif %}{{ name }}{% endcapture %}
-{% assign description = page.description | default: site.description | strip_html | strip %}
+{% assign description = page.meta_description | default: page.description | default: site.description | strip_html | strip %}
 {% assign canonical = page.url | remove_first: 'index.html' | absolute_url %}
 {% assign language = page.lang | default: site.lang %}
 {% assign image = page.og_image | default: page.img | default: page.thumbnail | default: site.og_image | absolute_url %}

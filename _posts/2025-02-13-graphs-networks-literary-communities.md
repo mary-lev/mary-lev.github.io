@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Literary Communities in Saint Petersburg 1999-2019"
+meta_description: "Graphs & Networks 2025 talk: how Saint Petersburg literary communities formed, changed and dissolved between 1999 and 2019."
 date: 2025-02-13 09:00:00 +0000
 categories: conferences network-analysis
 description: Graphs & Networks Conference 2025, Università della Svizzera italiana, Mendrisio, Switzerland

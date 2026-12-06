@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Resources
+meta_description: "Digital editions, visualizations, datasets and research software by Mariia Levchenko, with links to code repositories and project notes."
 permalink: /repositories/
 nav: true
 nav_order: 4

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "St. Petersburg Literary Network (based on the SPbLitGuide newsletters)"
+meta_description: "DH-Russia seminar talk: network analysis of Saint Petersburg literary communities from twenty years of SPbLitGuide event listings."
 date: 2025-01-31 09:00:00 +0000
 categories: conferences digital-humanities
 description: DH-Russia National Research and Project Seminar, Moscow, Russia

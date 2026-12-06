@@ -2,6 +2,7 @@
 layout: default
 permalink: /blog/
 title: Writing
+meta_description: "Writing by Mariia Levchenko: conference talks and research notes on digital editions, literary networks and computational literary studies."
 nav: true
 nav_order: 3
 pagination:
