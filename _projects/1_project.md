@@ -16,6 +16,7 @@ papers:
   - levchenko2024commentare
   - levchenko2025tei
   - levchenko2024chr
+llms_summary: "digital edition of Manzoni's _I Promessi Sposi_ (Quarantana, 1840–42) with forty commented editions and fourteen translations in ten languages; every word has an XML identifier, so each note points to the exact words it discusses."
 ---
 
 Ersilia Russo, Beatrice Nava, Maria Levchenko and Giulia Menna developed the edition at the University of Bologna. Readers can move from a passage of Manzoni’s novel to its illustrations and compare the readings offered by different commentators.

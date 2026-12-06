@@ -8,6 +8,7 @@ importance: 3
 category: work
 github: https://github.com/mary-lev/alto2tei
 slug: alto-to-tei
+llms_summary: "converts eScriptorium ALTO XML to TEI, with Segmonto document structure."
 ---
 
 `alto2tei` converts ALTO XML files exported from eScriptorium into TEI XML, using the Segmonto ontology to classify page zones and line types.

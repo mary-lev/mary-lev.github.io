@@ -11,9 +11,11 @@ slug: historical-ocr
 featured_research: true
 live_url: https://mary-lev.github.io/historical-ocr-analysis/
 live_label: Compare page images and transcriptions
+featured_label: Open the viewer
 papers:
   - levchenko2025corpora
   - levchenko2025ocr
+llms_summary: "how faithfully language models transcribe eighteenth-century Russian books; models both lose historical letters and insert archaic ones, so the character error rate alone tells only part of the story."
 ---
 
 Russian books printed in civil type preserve spellings that differ from both modern Russian and older Slavonic writing. A transcription can lose that evidence even when a reader would recognize every word.

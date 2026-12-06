@@ -62,7 +62,8 @@ npx prettier --write "**/*.{html,liquid}" --plugin=@shopify/prettier-plugin-liqu
 ## Content Types
 
 - **Blog posts**: Markdown files in `_posts/` (the "Writing" section); the tag links shown on the Writing page are set by `display_tags` in `_config.yml`
-- **Projects**: Individual project pages with images and descriptions
+- **Projects**: Individual project pages with images and descriptions. `featured_research: true` puts a project on the homepage; its link there uses `featured_label` (or `live_label`) with `live_url`. `llms_summary` is the project's line in `/llms.txt`
+- **llms.txt**: rendered by Jekyll. Projects come from `_projects/` (not hidden, sorted by `importance`) and GitHub repositories from `_data/repositories.yml`; the profile, publications, datasets and Zenodo software are written by hand
 - **Publications**: Managed via BibTeX files in `_bibliography/`
 - **CV data**: JSON Resume format in `assets/json/resume.json` (sections listed under `jsonresume:` in `_config.yml`). Never add a phone number or private address.
 - **Jupyter notebooks**: Integrated display of `.ipynb` files for data science projects

@@ -16,6 +16,7 @@ github: https://github.com/mary-lev/spblitguide
 papers:
   - levchenko2025computational
   - levchenko_2023_10086515
+llms_summary: "literary events in St Petersburg, 1999–2019; 15,012 events and 862 venues, with a network of participants that shows clusters around venues and the people who connected different literary circles."
 ---
 
 Daria Sukhovey’s [SPbLitGuide newsletters](https://isvoe.ru/spblitgid/) recorded readings and other literary events across the city. Two decades of listings make it possible to trace venues and connections between writers who shared a stage.

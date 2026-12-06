@@ -9,6 +9,7 @@ data_license: https://creativecommons.org/licenses/by/4.0/
 data_description: "Data, code and results for the paper Attested, Not Exhaustive (Computational Humanities Research 2027): three commentary-derived golds of scholar-attested intertextual relations, retrieval probes and experiments."
 importance: 3
 description: Following motifs and quotations across poems.
+llms_summary: "benchmarks for intertextuality detection built from scholarly commentaries (286 attested relations in Russian poetry, 158 evaluable against 45,452 poems), treated as attested rather than exhaustive."
 ---
 
 Scholarly commentaries document intertextual relations, but never exhaust them. _Attested, Not Exhaustive: Constructing and Evaluating Benchmarks for Literary Intertextuality Detection_ (CHR 2027) treats commentary-derived gold as a versioned pool of scholarly attestations: evaluation measures recovery of documented relations, while new candidates require separate philological assessment. The cases are Russian poetry (286 attested relations, 158 evaluable against 45,452 poems), biblical references in Dostoevsky’s _Crime and Punishment_ and Dante–Duecento citations.

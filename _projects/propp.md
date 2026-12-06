@@ -10,10 +10,12 @@ importance: 0
 featured_research: true
 live_url: https://propp-morphology.github.io/
 live_label: Explore the visualization in English
+featured_label: Open the visualization
 github: https://github.com/propp-morphology/propp-morphology.github.io
 code_url: https://doi.org/10.5281/zenodo.24848932
 img: assets/img/propp.png
 og_image: /assets/img/propp.png
+llms_summary: "bilingual interactive guide to Propp's 31 functions and seven spheres of action, following his analysis of _The Swan-Geese_."
 ---
 
 **[Open the visualization in English](https://propp-morphology.github.io/)** · [на русском](https://propp-morphology.github.io/ru/)

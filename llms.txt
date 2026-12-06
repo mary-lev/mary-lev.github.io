@@ -1,3 +1,8 @@
+---
+layout: none
+permalink: /llms.txt
+sitemap: false
+---
 # Mariia Levchenko
 
 > Literary scholar and software engineer working on Russian and Italian literature. Doctoral researcher in Cultural Heritage in the Digital Ecosystem (41st cycle) at the University of Bologna, affiliated with the Department of Classical Philology and Italian Studies (FICLIT).
@@ -23,16 +28,10 @@ Publishes as Mariia Levchenko, Maria Levchenko, Maria A. Levchenko and Мари�
 
 ## Projects
 
-- [Leggo Manzoni](https://mary-lev.github.io/projects/leggomanzoni/): digital edition of Manzoni's _I Promessi Sposi_ (Quarantana, 1840–42) with forty commented editions and fourteen translations in ten languages; every word has an XML identifier, so each note points to the exact words it discusses.
-- [SPbLitGuide](https://mary-lev.github.io/projects/spblitguide/): literary events in St Petersburg, 1999–2019; 15,012 events and 862 venues, with a network of participants that shows clusters around venues and the people who connected different literary circles.
-- [Historical OCR Analysis](https://mary-lev.github.io/projects/historical-ocr/): how faithfully language models transcribe eighteenth-century Russian books; models both lose historical letters and insert archaic ones, so the character error rate alone tells only part of the story.
-- [Authorship attribution in Russian and Italian poetry](https://mary-lev.github.io/projects/stylometry/): stylometry compared with embeddings for 29 Russian and 52 Italian poets; for the Russian poems, character sequences and word pairs explain most of the authorship signal, while the Italian embeddings retain more.
-- [Intertextuality in Russian poetry](https://mary-lev.github.io/projects/intertextuality/): benchmarks for intertextuality detection built from scholarly commentaries (286 attested relations in Russian poetry, 158 evaluable against 45,452 poems), treated as attested rather than exhaustive.
-- [Propp's Morphology of the Folktale](https://mary-lev.github.io/projects/propp/): bilingual interactive guide to Propp's 31 functions and seven spheres of action, following his analysis of _The Swan-Geese_.
-- [DiScEPT translation alignment](https://mary-lev.github.io/projects/discept/): BertAlign service that proposes passage alignments between a text and its translation, from plain text or TEI XML, stored as stand-off annotations.
-- [NER Models Evaluation](https://mary-lev.github.io/projects/ner/): traditional named entity recognition models compared with LLM-based methods on Russian cultural news texts; GPT-4o prompted for JSON output reached the highest F1 score for person names (0.93).
-- [ALTO-to-TEI Converter](https://mary-lev.github.io/projects/alto-to-tei/): converts eScriptorium ALTO XML to TEI, with Segmonto document structure.
-
+{% assign projects = site.projects | where_exp: "p", "p.hidden != true" | sort: "importance" -%}
+{% for project in projects -%}
+- [{{ project.title }}]({{ project.url | absolute_url }}): {{ project.llms_summary | default: project.description }}
+{% endfor %}
 ## Selected publications
 
 - Levchenko, M. (2026). From Page Images to TEI: Schema-Guided LLM Transcription of Complex Literary Documents. Slides, University of Bologna. https://doi.org/10.5281/zenodo.23992526
@@ -60,15 +59,10 @@ Full list: https://mary-lev.github.io/publications/
 - [Da Ponte Online — A Digital Scholarly Edition (Web Application)](https://doi.org/10.5281/zenodo.21083489): with Alessandro Borin, Alessandro Malavasi and Marta Pacchin; digital scholarly edition of late-17th–18th-century Italian libretti (https://daponte.ficlit.unibo.it)
 - [Propp's Tale Schema](https://doi.org/10.5281/zenodo.24848932): archived code of the Propp visualization
 - [Stylometry or Embeddings? (code)](https://doi.org/10.5281/zenodo.21736209): archived code for the JCLS article
-- [LeggoManzoni](https://github.com/LeggoManzoni/leggomanzoni): source of the Leggo Manzoni edition of I Promessi Sposi with its commentaries
-- [spblitguide](https://github.com/mary-lev/spblitguide): social network and geodata analysis of the SPbLitGuide literary events
-- [historical-ocr-analysis](https://github.com/mary-lev/historical-ocr-analysis): OCR error analysis and visualization for eighteenth-century Russian books in civil type
-- [stylometry_or_embeddings](https://github.com/mary-lev/stylometry_or_embeddings): code for "Stylometry or Embeddings? Authorship Attribution for Russian and Italian Poetry"
-- [bertalign-api](https://github.com/mary-lev/bertalign-api): multilingual sentence alignment service using LaBSE embeddings, built for DiScEPT
-- [alto2tei](https://github.com/mary-lev/alto2tei): converts eScriptorium ALTO XML to TEI, with Segmonto document structure
-- [NER](https://github.com/mary-lev/NER): evaluation of named entity recognition models for Russian news texts in the cultural domain
 - [propp-morphology.github.io](https://github.com/propp-morphology/propp-morphology.github.io): source of the Propp visualization
-- [kamen](https://github.com/mary-lev/kamen): The Digital Stone, a multi-version diplomatic edition of Mandelstam's _Камень_ with a critical apparatus (https://mary-lev.github.io/kamen/)
+{% for repo in site.data.repositories.github_repos -%}
+- [{{ repo | split: "/" | last }}](https://github.com/{{ repo }}){% if site.data.repositories.repo_descriptions[repo] %}: {{ site.data.repositories.repo_descriptions[repo] }}{% endif %}
+{% endfor -%}
 
 ## Optional
 
