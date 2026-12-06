@@ -60,5 +60,3 @@ sequenceDiagram
    - Outcome: Latitude and longitude coordinates for each unique address.
 
 <!-- prettier-ignore-end -->
-
-This pipeline effectively transformed a large volume of unstructured data into a clean, structured dataset suitable for further analysis and visualization. The use of various libraries and APIs ensured accurate extraction and standardization of key information, making the dataset a valuable resource for understanding literary events and their geographical distribution.

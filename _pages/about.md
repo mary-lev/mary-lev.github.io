@@ -11,7 +11,7 @@ selected_papers: true
 social: true
 ---
 
-I am a literary scholar and software engineer, working primarily on Russian and Italian literature.
+I am a literary scholar and software engineer working primarily on Russian and Italian literature.
 
 Many of the questions literary scholars formulated a hundred years ago seem to me more interesting than those currently posed in Digital Humanities, not least because we now have the means to test them. Some of these questions require a lifetime of reading; others turn out to be surprisingly amenable to computation.
 
@@ -21,4 +21,4 @@ My research ranges from textual criticism and literary history to intertextualit
 
 I am currently a doctoral researcher at the University of Bologna.
 
-[University profile]({{ site.work_url }}) · [ORCID](https://orcid.org/{{ site.orcid_id }}) · [GitHub](https://github.com/{{ site.github_username }}) · [Contact](mailto:{{ site.email }})
+[University profile]({{ site.work_url }}) · [ORCID](https://orcid.org/{{ site.orcid_id }}) · [Google Scholar](https://scholar.google.com/citations?user={{ site.scholar_userid }}) · [GitHub](https://github.com/{{ site.github_username }}) · [Contact](mailto:{{ site.email }})

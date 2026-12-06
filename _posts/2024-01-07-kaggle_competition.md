@@ -10,9 +10,9 @@ toc:
   sidebar: left
 ---
 
-It was <a href="https://www.kaggle.com/competitions/news-scraping-competition/overview">my first kaggle competition</a>, and I have won it!
+It was [my first Kaggle competition](https://www.kaggle.com/competitions/news-scraping-competition/overview), and I won!
 
-This fairly simple news classification competition was run by the Faculty of Computer Science (FCS) at the Higher School of Economics (HSE) as part of their bootcamp. What made this win special was how I achieved it: through a simple yet effective approach.
+The task was a straightforward news classification competition run by the Faculty of Computer Science (FCS) at the Higher School of Economics (HSE) as part of their bootcamp. What made the win interesting was how simple the final solution turned out to be.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -23,23 +23,23 @@ This fairly simple news classification competition was run by the Faculty of Com
     The Leaderboard.
 </div>
 
-## The Challenge
+## The challenge
 
-The task was to predict news topics. We were to categorize news as ‘Society/Russia’, ‘Science and Technology’, and other types. Our unique idea was to accumulate training data by scraping news sites. To solve this problem, I first carefully probed the test data. This exploration was very important to selecting which specific data to analyze. As a result, I collected material for three years from Lenta. Ru and four years from Fontanka. Ru.
+The goal was to predict topic labels for Russian news articles (_Society/Russia_, _Science and Technology_, and several other categories). Rather than relying only on the provided training split, I inspected the test data carefully to see which sources and time periods it drew from, then scraped additional training articles—three years of archives from Lenta.ru and four years from Fontanka.ru.
 
-## Complexity or Simplicity?
+## Complexity or simplicity?
 
-At first, I thought about using a less complex model like CatBoost or XGBoost,even went the route of testing out a bit of advanced transformers. I didn't get what I wanted from any of these That took me to the next phase, one in which I decided to rely on the simple side. Using basic techniques like CountVectorizer and TfidfVectorizer, combined with Logistic Regression, I made not only a model that was efficient but amazingly more effective than complex alternatives.
+At first, I tried gradient boosting (CatBoost and XGBoost) and even tested transformer models, but none of them gave the results I was hoping for. I stepped back and tried a much simpler setup: `CountVectorizer` and `TfidfVectorizer` paired with Logistic Regression. That pipeline was not only faster to iterate on, it also outperformed the heavier models.
 
-## The Results: A Clear Victory for Simplicity
+## Results
 
-The approach was successful, with accuracy scores of 0.92 on CountVectorizer and 0.93 on TfidfVectorizer. The final results of this competition were particularly impressive. The public accuracy was 0.98548 and the private score was 0.98756. These numbers demonstrate that carefully-made simple approaches can surpass more intricate ones in efficiency.
+Cross-validation accuracy reached 0.92 with `CountVectorizer` and 0.93 with `TfidfVectorizer`. On the competition leaderboard, the final model scored 0.98548 public accuracy and 0.98756 private accuracy—a good reminder that well-chosen training data and a simple baseline can beat more complex architectures.
 
-In the spirit of community and collaboration, I've uploaded <a href="https://www.kaggle.com/marialevchenko/datasets">both datasets used in this competition to Kaggle</a>. I hope that these resources will help future explorers in their data science pursuits.
+I uploaded [both datasets used in this competition to Kaggle](https://www.kaggle.com/marialevchenko/datasets) so others can reuse them.
 
-## Exploring Further: Topic Modeling in Russian News
+## Exploring further: topic modeling in Russian news
 
-The competition inspired me to explore topic modeling within Russian news texts. I was motivated by my work on news classification. I hope to uncover how subjects and lexicon in Russian news have evolved over the last three years. The purpose of this journey into topic modeling is to gain deeper insights into the shifts in societal and cultural narratives as reflected in the media. This project is ongoing, and I'll keep you updated with my findings as they unfold.
+Working on this competition also pushed me to start a follow-up experiment on topic modeling in Russian news, looking at how topics and vocabulary shifted over those three years.
 
 {::nomarkdown}
 {% assign jupyter_path = "assets/jupyter/news-classification.ipynb" | relative_url %}

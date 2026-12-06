@@ -52,6 +52,8 @@ layout: default
           {{ project.description }}
           {% if project.slug == 'propp' -%}
             <a href="{{ project.live_url }}">Open the visualization</a>
+          {%- elsif project.slug == 'historical-ocr' -%}
+            <a href="{{ project.live_url }}">Open the viewer</a>
           {%- endif %}
         </dd>
       {% endfor %}
