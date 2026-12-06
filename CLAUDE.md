@@ -68,6 +68,11 @@ npx prettier --write "**/*.{html,liquid}" --plugin=@shopify/prettier-plugin-liqu
 - **CV data**: JSON Resume format in `assets/json/resume.json` (sections listed under `jsonresume:` in `_config.yml`). Never add a phone number or private address.
 - **Jupyter notebooks**: Integrated display of `.ipynb` files for data science projects
 
+## Automation
+
+- **Monthly site update** (`.github/workflows/site-update.yml`, 1st of each month, or run by hand): `.github/scripts/site_update.py` checks ORCID, OpenAlex and Zenodo (DataCite as fallback) for DOIs missing from the site, fetches their BibTeX, adds GitHub repositories with the `portfolio` topic to `_data/repositories.yml`, and opens or updates a draft pull request from the `site-update` branch. It also reports broken links (404, 410, missing domains), past posts in the future tense, and a homepage without the newest year's publications. DOIs listed in `.github/site-update-ignore.txt` are never suggested.
+- **Add a talk** (`.github/ISSUE_TEMPLATE/add-talk.yml` and `.github/workflows/add-talk.yml`): an issue opened by the site owner with this form adds the talk to `presentations` in `assets/json/resume.json` and opens a pull request that closes the issue.
+
 ## Theme Customization
 
 The site uses the al-folio academic theme with customizations:

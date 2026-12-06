@@ -1,0 +1,39 @@
+name: Add a talk
+description: Add a conference talk to the CV. A pull request is opened automatically.
+title: "[Talk] "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Conference or venue
+      placeholder: XV Convegno Annuale AIUCD
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: City and country
+      placeholder: Cagliari, Italy
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      description: YYYY-MM-DD
+      placeholder: "2026-06-03"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Slides or paper URL
+      description: Optional
+    validations:
+      required: false
