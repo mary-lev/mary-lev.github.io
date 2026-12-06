@@ -1,6 +1,7 @@
 ---
 layout: page
 title: EU Export Sanctions Analysis
+permalink: /projects/6_project/
 description: The Missing Trade - Export-Import Data Discrepancies Under Sanctions Against Russia
 img: assets/img/sanctions.png
 importance: 6

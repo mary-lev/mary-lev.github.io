@@ -52,8 +52,28 @@
     <div class="title" itemscope itemtype="https://schema.org/{{ schema_type }}">
       <span itemprop="name">{{ entry.title }}</span>
       {% for author in entry.author_array %}
-        <meta itemprop="author" content="{{ author.first | escape }} {{ author.last | escape }}">
+        {% if site.scholar.last_name contains author.last %}
+          <span itemprop="author" itemscope itemtype="https://schema.org/Person" itemid="{{ '/#author' | absolute_url }}">
+            <meta itemprop="name" content="{{ author.first | escape }} {{ author.last | escape }}">
+          </span>
+        {% else %}
+          <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+            <meta itemprop="name" content="{{ author.first | escape }} {{ author.last | escape }}">
+          </span>
+        {% endif %}
       {% endfor %}
+      {% if entry.year %}<meta itemprop="datePublished" content="{{ entry.year | escape }}">{% endif %}
+      {% if entry.journal %}
+        <span itemprop="isPartOf" itemscope itemtype="https://schema.org/Periodical">
+          <meta itemprop="name" content="{{ entry.journal | escape }}">
+        </span>
+      {% elsif entry.booktitle %}
+        <span itemprop="isPartOf" itemscope itemtype="https://schema.org/Book">
+          <meta itemprop="name" content="{{ entry.booktitle | escape }}">
+        </span>
+      {% elsif entry.publisher %}
+        <meta itemprop="publisher" content="{{ entry.publisher | escape }}">
+      {% endif %}
       {% if entry.url %}<link itemprop="url" href="{{ entry.url | escape }}">{% endif %}
       {% if entry.doi %}<meta itemprop="identifier" content="https://doi.org/{{ entry.doi | escape }}">{% endif %}
     </div>

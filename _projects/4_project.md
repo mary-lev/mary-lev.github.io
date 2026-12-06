@@ -1,6 +1,7 @@
 ---
 layout: research
 title: Historical OCR Analysis
+redirect_from: /projects/4_project/
 description: How faithfully do language models transcribe eighteenth-century Russian books?
 img: assets/img/ocr.png
 importance: 4

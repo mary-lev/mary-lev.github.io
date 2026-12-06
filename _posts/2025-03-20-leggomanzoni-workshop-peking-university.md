@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "LeggoManzoni Workshop at Peking University: Digital Humanities Meets Chinese Translation"
+meta_description: "A Bologna workshop at Peking University introducing students to digital humanities methods through Manzoni's I Promessi Sposi and LeggoManzoni."
 date: 2025-03-20 09:00:00 +0000
 categories: workshops digital-humanities international-collaboration
 description: University of Bologna team leads innovative digital humanities workshop at Peking University

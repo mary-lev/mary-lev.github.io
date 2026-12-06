@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "СтихиРу vs поэтический канон: к вопросу о количественном измерении графомании"
+meta_description: "Talk at Pushkinskij Dom: can quantitative measures separate canonical Russian poetry from poems published on Stihi.ru?"
 date: 2024-10-07 09:00:00 +0000
 categories: conferences russian-literature
 description: Графомания. Русская литература и ее границы, Institute of Russian Literature, Saint Petersburg

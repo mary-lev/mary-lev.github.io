@@ -2,6 +2,7 @@
 layout: post
 research: spblitguide
 title: "Computational Analysis of Literary Communities: Event-Based Social Network Study of St. Petersburg 1999-2019"
+meta_description: "CLS 2025 talk: Saint Petersburg literary communities traced through co-participation in 15,012 cultural events, 1999–2019."
 date: 2025-07-03 09:00:00 +0000
 categories: conferences computational-literary-studies
 description: 4th Annual Conference of Computational Literary Studies 2025, Krakow, Poland

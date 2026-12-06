@@ -2,6 +2,7 @@
 layout: post
 research: discept
 title: "Manual and Automatic Alignment of I Promessi Sposi: Results and Open Issues"
+meta_description: "Workshop talk in Rome on manual and automatic alignment of Manzoni's I Promessi Sposi and its translations for multilingual digital editions."
 date: 2024-09-26 09:00:00 +0000
 categories: conferences digital-editions
 description: Aligned Translations for Digital Scholarly Editions, Roma, Italy

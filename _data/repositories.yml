@@ -13,3 +13,16 @@ github_repos:
   - LeggoManzoni/leggomanzoni
 
   - mary-lev/stylometry_or_embeddings
+
+# One line shown after each repository on /repositories/.
+repo_descriptions:
+  mary-lev/bertalign-api: Multilingual sentence alignment service using LaBSE embeddings, built for DiScEPT.
+  mary-lev/alto2tei: Converts eScriptorium ALTO XML to TEI, with Segmonto document structure.
+  mary-lev/historical-ocr-analysis: OCR error analysis and visualization for eighteenth-century Russian books in civil type.
+  mary-lev/NER: Evaluation of named entity recognition models for Russian news texts in the cultural domain.
+  mary-lev/Lenta.Ru-News-Dataset: Corpus of Russian news articles collected from Lenta.Ru (fork).
+  mary-lev/spblitguide: Social network and geodata analysis of the SPbLitGuide literary events.
+  mary-lev/kamen: "The Digital Stone: a multi-version diplomatic edition of Mandelstam's Камень with a critical apparatus."
+  mary-lev/banksy: Banksy Linked Open Data project.
+  LeggoManzoni/leggomanzoni: Source of the Leggo Manzoni edition of I Promessi Sposi with its commentaries.
+  mary-lev/stylometry_or_embeddings: Code for "Stylometry or Embeddings? Authorship Attribution for Russian and Italian Poetry".

@@ -2,6 +2,7 @@
 layout: post
 research: leggomanzoni
 title: "Automatic Translation Alignment Pipeline for Multilingual Digital Editions of Literary Works"
+meta_description: "CHR 2024 talk: an automatic pipeline for aligning translations of literary works in multilingual digital scholarly editions."
 date: 2024-12-04 09:00:00 +0000
 categories: conferences computational-humanities
 description: Computational Humanities Research 2024, Aarhus University, Denmark

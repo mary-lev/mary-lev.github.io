@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Subject Indexing, Chatbot, and Computational Text Analysis in Zemelah.online: A Digital Archive of Soviet-Era Jewish Egodocuments"
+meta_description: "Talk on Zemelah.online, a digital archive of Soviet-era Jewish egodocuments, and how large language models changed its workflow."
 date: 2025-06-10 09:00:00 +0000
 categories: conferences digital-archives
 description: Israeli International Conference on Digital Humanities and Social Sciences, Ra'anana, Israel
