@@ -30,6 +30,9 @@
 <meta name="author" content="{{ name | escape }}">
 <meta name="description" content="{{ description | escape }}">
 <link rel="canonical" href="{{ canonical | escape }}">
+{% if page.layout == 'archive-tag' or page.layout == 'archive-category' or page.layout == 'archive-year' or paginator.page > 1 %}
+  <meta name="robots" content="noindex, follow">
+{% endif %}
 {% for translation in page.translations %}
   <link rel="alternate" hreflang="{{ translation[0] }}" href="{{ translation[1] | absolute_url | escape }}">
 {% endfor %}

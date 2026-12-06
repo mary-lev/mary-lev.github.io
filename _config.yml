@@ -244,6 +244,10 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: "english_cv.pdf"
+    values:
+      sitemap: false
 
 sass:
   style: compressed
