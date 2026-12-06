@@ -11,6 +11,7 @@ featured_research: true
 live_url: https://propp-morphology.github.io/
 live_label: Explore the visualization in English
 github: https://github.com/propp-morphology/propp-morphology.github.io
+code_url: https://doi.org/10.5281/zenodo.24848932
 img: assets/img/propp.png
 og_image: /assets/img/propp.png
 ---
@@ -25,4 +26,4 @@ The visualization sets out all 31 functions, their symbols and the seven spheres
 
 [Описание проекта на русском]({{ '/ru/projects/propp/' | relative_url }})
 
-**Citation** · Maria Levchenko, with Claude (2026). _Propp’s Morphology of the Folktale on one page_. [Interactive edition](https://propp-morphology.github.io/).
+**Citation** · Maria Levchenko, with Claude (2026). _Propp’s Morphology of the Folktale on one page_. [Interactive edition](https://propp-morphology.github.io/). [doi:10.5281/zenodo.24848932](https://doi.org/10.5281/zenodo.24848932)

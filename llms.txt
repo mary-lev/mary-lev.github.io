@@ -35,6 +35,7 @@ Publishes as Mariia Levchenko, Maria Levchenko, Maria A. Levchenko and Мари�
 
 ## Selected publications
 
+- Levchenko, M. (2026). From Page Images to TEI: Schema-Guided LLM Transcription of Complex Literary Documents. Slides, University of Bologna. https://doi.org/10.5281/zenodo.23992526
 - Levchenko, M. (2026). Stylometry or Embeddings? Authorship Attribution for Russian and Italian Poetry. _Journal of Computational Literary Studies_. https://doi.org/10.48694/jcls.4754
 - Levchenko, M., Nava, B., Russo, E. (2026). LeggoManzoni: a TEI Model for an Automated Alignment of Comments and Translations of The Betrothed. _Umanistica Digitale_. https://doi.org/10.60923/issn.2532-8816/25625
 - Zhang, S., Levchenko, M., et al. (2026). Repurposing and Adapting Language Resources for a Historical Italian Large Language Model Benchmark. _Journal of Open Humanities Data_. https://doi.org/10.5334/johd.538
@@ -50,10 +51,15 @@ Full list: https://mary-lev.github.io/publications/
 
 ## Datasets
 
-- [Literary Events in Saint Petersburg (1999–2019) from SPbLitGuide Newsletters](https://doi.org/10.5281/zenodo.13753154): Zenodo, 2024 version (first version 2023: https://doi.org/10.5281/zenodo.10086515)
-- [Stylometry or Embeddings? Authorship Attribution for Russian and Italian Poetry](https://doi.org/10.5281/zenodo.18260458): Zenodo, 2026, data and code for the JCLS article
+- [Literary Events in Saint Petersburg (1999–2019) from SPbLitGuide Newsletters](https://doi.org/10.5281/zenodo.10086514): Zenodo, all versions
+- [Stylometry or Embeddings? Authorship Attribution for Russian and Italian Poetry](https://doi.org/10.5281/zenodo.18258252): Zenodo, corpora and embeddings for the JCLS article
+- [Attested, Not Exhaustive: Constructing and Evaluating Benchmarks for Literary Intertextuality Detection](https://doi.org/10.5281/zenodo.24309021): Zenodo, data, code and results for the CHR 2027 paper
 
 ## Software
+
+- [Da Ponte Online — A Digital Scholarly Edition (Web Application)](https://doi.org/10.5281/zenodo.21083489): with Alessandro Borin, Alessandro Malavasi and Marta Pacchin; digital scholarly edition of late-17th–18th-century Italian libretti (https://daponte.ficlit.unibo.it)
+- [Propp's Tale Schema](https://doi.org/10.5281/zenodo.24848932): archived code of the Propp visualization
+- [Stylometry or Embeddings? (code)](https://doi.org/10.5281/zenodo.21736209): archived code for the JCLS article
 
 - [LeggoManzoni](https://github.com/LeggoManzoni/leggomanzoni)
 - [spblitguide](https://github.com/mary-lev/spblitguide)
