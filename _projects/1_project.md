@@ -20,6 +20,8 @@ papers:
 
 Ersilia Russo, Beatrice Nava, Maria Levchenko and Giulia Menna developed the edition at the University of Bologna. Readers can move from a passage of Manzoni’s novel to its illustrations and compare the readings offered by different commentators.
 
+The edition brings together forty commented editions and fourteen translations in ten languages, all referenced to the 1840–42 Quarantana. Commentary notes are aligned to the text by flexible matching and translations at sentence level with Bertalign and LaBSE embeddings; both alignments are checked by experts.
+
 {% include figure.liquid path="assets/img/13.jpg" alt="Leggo Manzoni digital edition homepage" class="img-fluid rounded" %}
 
 ## Encoding the commentary

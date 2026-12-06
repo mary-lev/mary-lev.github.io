@@ -86,9 +86,40 @@
           ]
         }
       {% else %}
-        {% if page.github %}
-          "about": {"@type": "SoftwareSourceCode", "name": {{ page.title | jsonify }}, "codeRepository": {{ page.github | jsonify }}},
+        {% if page.collection == 'posts' %}
+          {% assign keywords = page.tags | concat: page.categories | uniq %}
+          "headline": {{ page.title | jsonify }},
+          "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+          {% if page.last_modified_at %}"dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},{% endif %}
+          {% if keywords.size > 0 %}"keywords": {{ keywords | join: ', ' | jsonify }},{% endif %}
+          "image": {{ image | jsonify }},
+          "mainEntityOfPage": {"@type": "WebPage", "@id": {{ canonical | jsonify }}},
         {% endif %}
+        {% capture about %}
+          {% if page.data_url %}
+            {
+              "@type": "Dataset",
+              "name": {{ page.data_title | default: page.title | jsonify }},
+              "description": {{ description | jsonify }},
+              "url": {{ page.data_url | jsonify }},
+              "identifier": {{ page.data_url | jsonify }},
+              {% if page.data_license %}"license": {{ page.data_license | jsonify }},{% endif %}
+              "isAccessibleForFree": true,
+              "creator": {"@type": "Person", "@id": {{ person_id | jsonify }}, "name": {{ name | jsonify }}}
+            }{% if page.github %},{% endif %}
+          {% endif %}
+          {% if page.github %}
+            {
+              "@type": "SoftwareSourceCode",
+              "name": {{ page.title | jsonify }},
+              "description": {{ description | jsonify }},
+              "codeRepository": {{ page.github | jsonify }},
+              "author": {"@type": "Person", "@id": {{ person_id | jsonify }}, "name": {{ name | jsonify }}}
+            }
+          {% endif %}
+        {% endcapture %}
+        {% assign about = about | strip %}
+        {% if about != '' %}"about": [{{ about }}],{% endif %}
         "author": {"@type": "Person", "@id": {{ person_id | jsonify }}, "name": {{ name | jsonify }}}
       {% endif %}
     }

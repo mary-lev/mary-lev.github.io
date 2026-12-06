@@ -8,9 +8,13 @@ importance: 5
 category: work
 github: https://github.com/mary-lev/NER
 slug: ner
+papers:
+  - levchenko2025ner
 ---
 
 **NER Models Evaluation** provides comprehensive evaluation and modular implementation of Named Entity Recognition (NER) models for Russian cultural texts, comparing traditional NER approaches with modern LLM-based methods on a substantial cultural dataset spanning two decades.
+
+Among the models compared on person names in SPbLitGuide announcements, GPT-4o prompted for JSON output reached the highest F1 score (0.93) and GPT-4 the highest precision (0.99); a follow-up evaluation with GPT-4.1 reached an F1 score of 0.94.
 
 ## 🎯 Research Context
 

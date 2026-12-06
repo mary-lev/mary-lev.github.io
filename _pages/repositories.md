@@ -26,5 +26,5 @@ nav_order: 4
 
 {% for repo in site.data.repositories.github_repos %}
 
-- [{{ repo }}](https://github.com/{{ repo }})
+- [{{ repo }}](https://github.com/{{ repo }}){% if site.data.repositories.repo_descriptions[repo] %} · {{ site.data.repositories.repo_descriptions[repo] }}{% endif %}
   {% endfor %}

@@ -23,14 +23,14 @@ Publishes as Mariia Levchenko, Maria Levchenko, Maria A. Levchenko and Мари�
 
 ## Projects
 
-- [Leggo Manzoni](https://mary-lev.github.io/projects/leggomanzoni/): digital edition of Manzoni's _I Promessi Sposi_ (Quarantana) with forty commentaries and its translations; every word has an XML identifier, so each note points to the exact words it discusses.
+- [Leggo Manzoni](https://mary-lev.github.io/projects/leggomanzoni/): digital edition of Manzoni's _I Promessi Sposi_ (Quarantana, 1840–42) with forty commented editions and fourteen translations in ten languages; every word has an XML identifier, so each note points to the exact words it discusses.
 - [SPbLitGuide](https://mary-lev.github.io/projects/spblitguide/): literary events in St Petersburg, 1999–2019; 15,012 events and 862 venues, with a network of participants that shows clusters around venues and the people who connected different literary circles.
 - [Historical OCR Analysis](https://mary-lev.github.io/projects/historical-ocr/): how faithfully language models transcribe eighteenth-century Russian books; models both lose historical letters and insert archaic ones, so the character error rate alone tells only part of the story.
 - [Authorship attribution in Russian and Italian poetry](https://mary-lev.github.io/projects/stylometry/): stylometry compared with embeddings for 29 Russian and 52 Italian poets; for the Russian poems, character sequences and word pairs explain most of the authorship signal, while the Italian embeddings retain more.
 - [Intertextuality in Russian poetry](https://mary-lev.github.io/projects/intertextuality/): benchmarks for intertextuality detection built from scholarly commentaries (286 attested relations in Russian poetry, 158 evaluable against 45,452 poems), treated as attested rather than exhaustive.
 - [Propp's Morphology of the Folktale](https://mary-lev.github.io/projects/propp/): bilingual interactive guide to Propp's 31 functions and seven spheres of action, following his analysis of _The Swan-Geese_.
 - [DiScEPT translation alignment](https://mary-lev.github.io/projects/discept/): BertAlign service that proposes passage alignments between a text and its translation, from plain text or TEI XML, stored as stand-off annotations.
-- [NER Models Evaluation](https://mary-lev.github.io/projects/ner/): traditional named entity recognition models compared with LLM-based methods on Russian cultural news texts.
+- [NER Models Evaluation](https://mary-lev.github.io/projects/ner/): traditional named entity recognition models compared with LLM-based methods on Russian cultural news texts; GPT-4o prompted for JSON output reached the highest F1 score for person names (0.93).
 - [ALTO-to-TEI Converter](https://mary-lev.github.io/projects/alto-to-tei/): converts eScriptorium ALTO XML to TEI, with Segmonto document structure.
 
 ## Selected publications
@@ -63,6 +63,7 @@ Full list: https://mary-lev.github.io/publications/
 - [alto2tei](https://github.com/mary-lev/alto2tei)
 - [NER](https://github.com/mary-lev/NER)
 - [propp-morphology.github.io](https://github.com/propp-morphology/propp-morphology.github.io)
+- [kamen](https://github.com/mary-lev/kamen): The Digital Stone, a multi-version diplomatic edition of Mandelstam's _Камень_ with a critical apparatus (https://mary-lev.github.io/kamen/)
 
 ## Optional
 
