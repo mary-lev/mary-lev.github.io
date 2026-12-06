@@ -2,7 +2,7 @@
 layout: page
 ---
 {{ content }}
-{% if page.live_url or page.github or page.data_url %}
+{% if page.live_url or page.github or page.data_url or page.code_url %}
   <h2>Resources</h2>
   <ul>
     {% if page.live_url %}
@@ -15,6 +15,9 @@ layout: page
     {% endif %}
     {% if page.github %}
       <li><a href="{{ page.github }}">Source code and documentation</a></li>
+    {% endif %}
+    {% if page.code_url %}
+      <li><a href="{{ page.code_url }}">Archived code (Zenodo)</a></li>
     {% endif %}
   </ul>
 {% endif %}

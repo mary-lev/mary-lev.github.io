@@ -6,7 +6,8 @@ slug: stylometry
 importance: 2
 description: Comparing stylometry and embeddings across two poetry corpora.
 github: https://github.com/mary-lev/stylometry_or_embeddings
-data_url: https://doi.org/10.5281/zenodo.18260458
+data_url: https://doi.org/10.5281/zenodo.18258252
+code_url: https://doi.org/10.5281/zenodo.21736209
 data_title: "Stylometry or Embeddings? Authorship Attribution for Russian and Italian Poetry"
 data_license: https://creativecommons.org/licenses/by/4.0/
 papers:

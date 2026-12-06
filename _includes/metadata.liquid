@@ -100,7 +100,7 @@
             {
               "@type": "Dataset",
               "name": {{ page.data_title | default: page.title | jsonify }},
-              "description": {{ description | jsonify }},
+              "description": {{ page.data_description | default: description | jsonify }},
               "url": {{ page.data_url | jsonify }},
               "identifier": {{ page.data_url | jsonify }},
               {% if page.data_license %}"license": {{ page.data_license | jsonify }},{% endif %}
@@ -114,6 +114,7 @@
               "name": {{ page.title | jsonify }},
               "description": {{ description | jsonify }},
               "codeRepository": {{ page.github | jsonify }},
+              {% if page.code_url %}"identifier": {{ page.code_url | jsonify }},{% endif %}
               "author": {"@type": "Person", "@id": {{ person_id | jsonify }}, "name": {{ name | jsonify }}}
             }
           {% endif %}

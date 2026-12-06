@@ -48,6 +48,8 @@
       {%- assign schema_type = 'ScholarlyArticle' %}
     {% elsif entry.type == 'book' -%}
       {%- assign schema_type = 'Book' -%}
+    {% elsif entry.type == 'software' -%}
+      {%- assign schema_type = 'SoftwareSourceCode' -%}
     {%- endif %}
     <div class="title" itemscope itemtype="https://schema.org/{{ schema_type }}">
       <span itemprop="name">{{ entry.title }}</span>
@@ -169,7 +171,7 @@
       {% capture entrytype %}<em>{{entry.journal}}</em>{% endcapture %}
     {% elsif proceedings contains entry.type %}
       {% capture entrytype %}<em>In {{entry.booktitle}}</em> {% endcapture %}
-    {% elsif entry.type == 'book' or entry.type == 'dataset' %}
+    {% elsif entry.type == 'book' or entry.type == 'dataset' or entry.type == 'software' %}
       {% capture entrytype %}{{ entry.publisher }}{% endcapture %}
     {% elsif thesis contains entry.type %}
       {% capture entrytype %}<em>{{entry.school}}</em> {% endcapture %}

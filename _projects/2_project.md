@@ -9,7 +9,7 @@ category: work
 slug: spblitguide
 live_url: https://spblitguide.streamlit.app/
 live_label: Explore the literary events
-data_url: https://doi.org/10.5281/zenodo.13753154
+data_url: https://doi.org/10.5281/zenodo.10086514
 data_title: "Literary Events in Saint Petersburg (1999-2019) from SPbLitGuide Newsletters"
 data_license: https://creativecommons.org/licenses/by/4.0/
 github: https://github.com/mary-lev/spblitguide

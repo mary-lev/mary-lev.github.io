@@ -3,6 +3,10 @@ layout: research
 img: assets/img/intertextuality.png
 title: Intertextuality in Russian poetry
 slug: intertextuality
+data_url: https://doi.org/10.5281/zenodo.24309021
+data_title: "Attested, Not Exhaustive: Constructing and Evaluating Benchmarks for Literary Intertextuality Detection"
+data_license: https://creativecommons.org/licenses/by/4.0/
+data_description: "Data, code and results for the paper Attested, Not Exhaustive (Computational Humanities Research 2027): three commentary-derived golds of scholar-attested intertextual relations, retrieval probes and experiments."
 importance: 3
 description: Following motifs and quotations across poems.
 ---
