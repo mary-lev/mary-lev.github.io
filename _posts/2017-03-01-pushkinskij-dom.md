@@ -7,8 +7,8 @@ description: The Pushkinsky House (Saint-Petersburg), 1st March 2017
 tags: word2vec stemmata KMeans
 ---
 
-In a recent presentation at the Department of Old Russian Literature of The Pushkinsky House (Institute of Russian Literature), we presented our project explored a novel vector-based approach to the stemma codicum of "Моление Даниила Заточника". This project aimed to map the genealogical relationships of its witnesses using computational methods.
+At a seminar of the Department of Old Russian Literature at the Institute of Russian Literature (Pushkinskij Dom), Elena Ripinskaya and I presented a vector-based experiment on the _stemma codicum_ of _Моление Даниила Заточника_ (_The Supplication of Daniel the Exile_).
 
-Elena Ripinskaya, a PhD candidate at the Institute of Russian Literature, provided the foundational material and the project's aim. She compiled a comprehensive table documenting the variations in each line across 11 manuscripts, setting the stage for in-depth textual analysis.
+Elena Ripinskaya, then a PhD candidate at the Institute of Russian Literature, formulated the philological problem and compiled a line-by-line collation table recording textual variants across 11 manuscript witnesses.
 
-My contribution was centered around the application of advanced computational techniques. I employed the word2vec algorithm to transform the manuscripts into semantic vector representations. Subsequently, I utilized KMeans clustering to systematically categorize these manuscripts. This methodology was pivotal in revealing distinct groups based on their textual similarities, thus bringing a new perspective to traditional stemmatological methods.
+My part was the computational experiment: I represented the witnesses as vectors using word2vec and grouped them with k-means clustering to see how far purely distributional similarity recovers the manuscript groups established by traditional stemmatology.

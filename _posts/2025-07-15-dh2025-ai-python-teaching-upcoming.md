@@ -16,7 +16,7 @@ I presented "AI-Supported Scaffolded Learning for Teaching Python in Digital Hum
 
 This presentation explored how artificial intelligence can enhance the teaching of programming skills in digital humanities contexts, specifically focusing on Python programming instruction.
 
-## Key Topics to Address
+## Key Topics
 
 ### AI-Supported Learning Framework
 
@@ -45,7 +45,7 @@ The presentation addressed:
 - How do we balance technical skill development with humanities research goals?
 - What are the ethical considerations in AI-assisted programming education?
 
-## Expected Contributions
+## Contributions
 
 ### Methodological
 

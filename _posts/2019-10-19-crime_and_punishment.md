@@ -10,6 +10,8 @@ featured: true
 description: Exploring speech and sound in Dostoevsky’s novel with Python.
 ---
 
+This notebook explores direct speech and sound in Dostoevsky's _Crime and Punishment_, using the text of the novel from the RVB edition. Direct speech is labelled by character in Doccano, then charted by how much each character speaks, how loud the speech is (judged from the verbs that introduce it) and where sound vocabulary, collected with navec embeddings, concentrates across the novel's parts and chapters.
+
 {::nomarkdown}
 {% assign jupyter_path = "assets/jupyter/dostoevsky.ipynb" | relative_url %}
 {% capture notebook_exists %}{% file_exists assets/jupyter/dostoevsky.ipynb %}{% endcapture %}

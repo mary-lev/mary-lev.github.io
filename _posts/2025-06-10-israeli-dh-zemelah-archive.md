@@ -8,7 +8,7 @@ description: Israeli International Conference on Digital Humanities and Social S
 tags: digital-archives jewish-studies topic-modeling LDA sentiment-analysis chatbot
 ---
 
-I will be presenting my collaborative work with Anastasia Glazanova (The Central Archives for the History of the Jewish People) on the Zemelah.online digital archive at the Israeli International Conference on Digital Humanities and Social Sciences at The Open University of Israel in Ra'anana.
+I presented collaborative work with Anastasia Glazanova (The Central Archives for the History of the Jewish People) on the Zemelah.online digital archive at the Israeli International Conference on Digital Humanities and Social Sciences at The Open University of Israel in Ra'anana.
 
 ## Project Overview
 
@@ -34,7 +34,7 @@ Beginning in late 2020, the project has evolved significantly alongside rapid de
 
 ### Topic Modeling with LDA
 
-Using Latent Dirichlet Allocation, we identified **8 distinct thematic clusters** in Soviet Jewish narratives:
+Using Latent Dirichlet Allocation, we identified **8 thematic clusters**, including:
 
 - **Family/Childhood** (20.96% - most prevalent theme)
 - **Personal Correspondence**

@@ -1,9 +1,10 @@
 ---
 layout: post
 title: "Tutorial on Distributive Semantics"
-date: 2015-08-27 07:05:37 +0200
+date: 2016-07-03 07:05:37 +0200
+redirect_from: /blog/2015/dh-jasnaya-polyana/
 categories: NLP talks&projects
-description: First Digital Humanities Summer School in Yasnaya Polyana (July 3-7, 2017)
+description: First Digital Humanities Summer School in Yasnaya Polyana (July 3–7, 2016)
 tags: word2vec distributive_semantics
 ---
 

@@ -10,62 +10,10 @@ description: AIUCD-2025, Verona, Italy
 tags: TEI digital-editions multilingual-texts XML encoding LeggoManzoni
 ---
 
-I presented the LeggoManzoni case study at AIUCD-2025 (The 14th Annual Conference of the Association of Digital Humanities and Digital Culture) in Verona, Italy. This presentation, co-authored with Beatrice Nava and Ersilia Russo, demonstrated how TEI encoding can serve as a unified structure for multilingual digital editions.
+At AIUCD 2025 (14th Annual Conference of the Association of Digital Humanities and Digital Culture) in Verona, I presented a paper co-authored with Beatrice Nava and Ersilia Russo on using TEI XML as a unified architecture for multilingual digital editions, taking [Leggo Manzoni](/projects/leggomanzoni/) as our case study.
 
-## Research Context
+The central encoding problem in a multilingual edition is keeping heterogeneous layers—a base text, multiple commentaries and translations in different languages—aligned without duplicating text or breaking validation. In Leggo Manzoni, the 1840–42 _Quarantana_ edition of _I Promessi Sposi_ is anchored at the word level with XML identifiers. Commentary notes point directly to the exact words they discuss, even when a note itself contains quotations, illustrations or bibliographic references. Translations in ten languages are aligned to the same base text at the sentence and segment level, with alignments generated automatically and reviewed by editors.
 
-The presentation addressed a key challenge in digital scholarly editing: how to create coherent, interoperable multilingual editions that maintain scholarly standards while enabling computational analysis and user interaction.
+Separating the base transcription from the commentary and alignment links keeps each layer maintainable and reusable: the same TEI files drive the web reading interface and can be queried directly for translation studies and comparative analysis.
 
-## The LeggoManzoni Project
-
-LeggoManzoni is a comprehensive digital edition project centered on Alessandro Manzoni's "I Promessi Sposi" (The Betrothed), featuring:
-
-- **Multiple language versions**: Italian original and various translations
-- **Critical apparatus**: Scholarly annotations and commentary
-- **Interactive features**: Enhanced reading experience with digital tools
-- **Educational focus**: Resources for teaching Italian literature
-
-## TEI Implementation Strategy
-
-Our approach demonstrates how TEI encoding can:
-
-### Unify Multiple Texts
-
-- **Parallel structure**: Consistent encoding across different language versions
-- **Alignment markers**: Linking corresponding passages between texts
-- **Hierarchical organization**: Maintaining textual relationships at multiple levels
-
-### Support Multilingual Features
-
-- **Language identification**: Proper markup for different languages and dialects
-- **Translation relationships**: Explicit connections between source and target texts
-- **Cultural annotations**: Context-sensitive explanatory materials
-
-### Enable Computational Analysis
-
-- **Structured data**: Machine-readable format for text mining and analysis
-- **Standardized markup**: Interoperability with digital humanities tools
-- **Extensible framework**: Capacity for future enhancements and additions
-
-## Technical Innovations
-
-The project showcases several advances in TEI practice:
-
-- **Modular design**: Reusable components for different texts and languages
-- **Validation frameworks**: Quality assurance for complex multilingual markup
-- **Publishing workflows**: From TEI source to multiple output formats
-
-## Broader Implications
-
-This work contributes to:
-
-- **Digital edition methodology**: Best practices for multilingual projects
-- **TEI development**: Extending standards for complex use cases
-- **Cultural heritage**: Preserving and presenting literary works digitally
-- **Educational technology**: Tools for literature teaching and learning
-
-## Publication
-
-The full paper is available with detailed technical specifications and case study analysis, providing a replicable model for similar multilingual digital edition projects.
-
-The LeggoManzoni project exemplifies how rigorous encoding standards can support both scholarly research and public engagement with literary heritage.
+For an example of the XML markup and links to the edition, code and related papers, see the [Leggo Manzoni project page](/projects/leggomanzoni/).

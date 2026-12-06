@@ -60,15 +60,14 @@ Full list: https://mary-lev.github.io/publications/
 - [Da Ponte Online — A Digital Scholarly Edition (Web Application)](https://doi.org/10.5281/zenodo.21083489): with Alessandro Borin, Alessandro Malavasi and Marta Pacchin; digital scholarly edition of late-17th–18th-century Italian libretti (https://daponte.ficlit.unibo.it)
 - [Propp's Tale Schema](https://doi.org/10.5281/zenodo.24848932): archived code of the Propp visualization
 - [Stylometry or Embeddings? (code)](https://doi.org/10.5281/zenodo.21736209): archived code for the JCLS article
-
-- [LeggoManzoni](https://github.com/LeggoManzoni/leggomanzoni)
-- [spblitguide](https://github.com/mary-lev/spblitguide)
-- [historical-ocr-analysis](https://github.com/mary-lev/historical-ocr-analysis)
-- [stylometry_or_embeddings](https://github.com/mary-lev/stylometry_or_embeddings)
-- [bertalign-api](https://github.com/mary-lev/bertalign-api)
-- [alto2tei](https://github.com/mary-lev/alto2tei)
-- [NER](https://github.com/mary-lev/NER)
-- [propp-morphology.github.io](https://github.com/propp-morphology/propp-morphology.github.io)
+- [LeggoManzoni](https://github.com/LeggoManzoni/leggomanzoni): source of the Leggo Manzoni edition of I Promessi Sposi with its commentaries
+- [spblitguide](https://github.com/mary-lev/spblitguide): social network and geodata analysis of the SPbLitGuide literary events
+- [historical-ocr-analysis](https://github.com/mary-lev/historical-ocr-analysis): OCR error analysis and visualization for eighteenth-century Russian books in civil type
+- [stylometry_or_embeddings](https://github.com/mary-lev/stylometry_or_embeddings): code for "Stylometry or Embeddings? Authorship Attribution for Russian and Italian Poetry"
+- [bertalign-api](https://github.com/mary-lev/bertalign-api): multilingual sentence alignment service using LaBSE embeddings, built for DiScEPT
+- [alto2tei](https://github.com/mary-lev/alto2tei): converts eScriptorium ALTO XML to TEI, with Segmonto document structure
+- [NER](https://github.com/mary-lev/NER): evaluation of named entity recognition models for Russian news texts in the cultural domain
+- [propp-morphology.github.io](https://github.com/propp-morphology/propp-morphology.github.io): source of the Propp visualization
 - [kamen](https://github.com/mary-lev/kamen): The Digital Stone, a multi-version diplomatic edition of Mandelstam's _Камень_ with a critical apparatus (https://mary-lev.github.io/kamen/)
 
 ## Optional

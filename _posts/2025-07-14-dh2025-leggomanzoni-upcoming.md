@@ -16,7 +16,7 @@ I presented "LeggoManzoni: A Multilingual Digital Edition for Translation Studie
 
 This presentation showcased the LeggoManzoni project as a case study in creating digital editions specifically designed for translation studies research and pedagogy.
 
-## Key Topics to Cover
+## Key Topics
 
 ### Multilingual Edition Design
 
@@ -49,9 +49,9 @@ The project addresses several key challenges in digital humanities and translati
 
 The "Comparative Literature Goes Digital" mini-conference brings together scholars working at the intersection of comparative literature and digital humanities, providing an ideal forum for discussing how digital methods can enhance cross-cultural literary analysis.
 
-## Expected Outcomes
+## Aims
 
-This presentation aims to:
+The presentation aimed to:
 
 - Demonstrate practical applications of digital editions in translation studies
 - Share methodological insights for multilingual digital projects
