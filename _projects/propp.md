@@ -17,7 +17,7 @@ og_image: /assets/img/propp.png
 
 **[Open the visualization in English](https://propp-morphology.github.io/)** · [на русском](https://propp-morphology.github.io/ru/)
 
-<a href="https://propp-morphology.github.io/">{% include figure.liquid path="assets/img/propp.png" alt="The opening of the Propp visualization: Propp’s formula for the tale The Swan-Geese, arranged by functional group" class="img-fluid rounded z-depth-1" %}</a>
+<div markdown="0"><a href="https://propp-morphology.github.io/">{% include figure.liquid path="assets/img/propp.png" alt="The opening of the Propp visualization: Propp’s formula for the tale The Swan-Geese, arranged by functional group" class="img-fluid rounded z-depth-1" %}</a></div>
 
 In his 1928 study, Vladimir Propp traced a recurring sequence of actions across Russian wonder tales. The companion follows his analysis of _The Swan-Geese_ so that readers can see how individual episodes correspond to the functions in his scheme.
 
