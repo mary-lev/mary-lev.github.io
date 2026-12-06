@@ -2,6 +2,7 @@
 layout: cv
 permalink: /cv/
 title: CV
+meta_description: "CV of Mariia Levchenko, doctoral researcher at the University of Bologna and software engineer: education, work, presentations and languages."
 nav: true
 nav_order: 5
 toc:

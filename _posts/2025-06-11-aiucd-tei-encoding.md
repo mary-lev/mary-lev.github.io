@@ -3,6 +3,7 @@ layout: post
 research: leggomanzoni
 selected_writing: true
 title: "TEI Encoding as a Unified Structure for Multilingual Digital Editions"
+meta_description: "AIUCD 2025 talk: TEI encoding as one structure for the LeggoManzoni multilingual edition of I Promessi Sposi, its translations and commentaries."
 date: 2025-06-11 09:00:00 +0000
 categories: conferences digital-editions
 description: AIUCD-2025, Verona, Italy

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Research
+meta_description: "Research projects by Mariia Levchenko: Leggo Manzoni, translation alignment, historical OCR, St Petersburg literary networks, stylometry and Propp."
 permalink: /projects/
 nav: true
 nav_order: 1

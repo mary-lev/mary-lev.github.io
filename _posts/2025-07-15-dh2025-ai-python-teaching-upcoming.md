@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "AI-Supported Scaffolded Learning for Teaching Python in Digital Humanities Education"
+meta_description: "DH2025 talk: an AI-supported scaffolded learning platform for teaching Python to digital humanities students at the University of Bologna."
 date: 2025-07-15 09:00:00 +0000
 categories: conferences digital-humanities education
 description: ADHO Digital Humanities Conference 2025, Lisbon, Portugal

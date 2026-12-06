@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Mapping Literary Space: A Social Network from the Timeline of Cultural Events"
+meta_description: "DH2024 talk: a social network analysis of Saint Petersburg literary life, 1999–2019, built from the SPbLitGuide newsletters of literary events."
 date: 2024-08-06 09:00:00 +0000
 categories: conferences digital-humanities
 description: ADHO Digital Humanities Conference 2024, George Mason University, Washington, DC

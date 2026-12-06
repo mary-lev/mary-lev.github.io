@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "LeggoManzoni: A Multilingual Digital Edition for Translation Studies"
+meta_description: "DH2025 talk: LeggoManzoni as a multilingual digital edition designed for translation studies research and teaching."
 date: 2025-07-14 09:00:00 +0000
 categories: conferences digital-humanities
 description: ADHO Digital Humanities Conference 2025, Lisbon, Portugal
